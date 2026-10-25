@@ -1,5 +1,211 @@
 [
   {
+    "added_at": "2026-10-24T06:20:32Z",
+    "title": "Sleepyhead",
+    "artists": [
+      "Passion Pit"
+    ],
+    "artist": "Passion Pit",
+    "album": "Manners",
+    "duration_ms": 174760,
+    "isrc": "USSM10901014",
+    "uri": "spotify:track:4prEPl61C8qZpeo3IkYSMl",
+    "spotify_url": "https://open.spotify.com/track/4prEPl61C8qZpeo3IkYSMl"
+  },
+  {
+    "added_at": "2026-10-22T17:59:56Z",
+    "title": "I Can Talk",
+    "artists": [
+      "Two Door Cinema Club"
+    ],
+    "artist": "Two Door Cinema Club",
+    "album": "Tourist History",
+    "duration_ms": 175906,
+    "isrc": "FRU700900083",
+    "uri": "spotify:track:4N90LxX3kWhJucPQ484Qy9",
+    "spotify_url": "https://open.spotify.com/track/4N90LxX3kWhJucPQ484Qy9"
+  },
+  {
+    "added_at": "2026-10-22T17:47:28Z",
+    "title": "90210 (feat. Kacy Hill)",
+    "artists": [
+      "Travis Scott",
+      "Kacy Hill"
+    ],
+    "artist": "Travis Scott, Kacy Hill",
+    "album": "Rodeo",
+    "duration_ms": 339066,
+    "isrc": "USSM11506731",
+    "uri": "spotify:track:51EC3I1nQXpec4gDk0mQyP",
+    "spotify_url": "https://open.spotify.com/track/51EC3I1nQXpec4gDk0mQyP"
+  },
+  {
+    "added_at": "2026-10-22T15:00:25Z",
+    "title": "DAWAN",
+    "artists": [
+      "Apparat"
+    ],
+    "artist": "Apparat",
+    "album": "LP5",
+    "duration_ms": 272879,
+    "isrc": "GBR8R1800750",
+    "uri": "spotify:track:2BJI8RyfQQaV84HuDiwvI6",
+    "spotify_url": "https://open.spotify.com/track/2BJI8RyfQQaV84HuDiwvI6"
+  },
+  {
+    "added_at": "2026-10-22T14:40:40Z",
+    "title": "Almost Nothing (feat. Okay Kaya)",
+    "artists": [
+      "Silent Poets",
+      "Okay Kaya"
+    ],
+    "artist": "Silent Poets, Okay Kaya",
+    "album": "Death Stranding (Songs from the Video Game)",
+    "duration_ms": 297906,
+    "isrc": "JPB531900155",
+    "uri": "spotify:track:3VxdB6CkozOId50NDIAs4d",
+    "spotify_url": "https://open.spotify.com/track/3VxdB6CkozOId50NDIAs4d"
+  },
+  {
+    "added_at": "2026-10-22T12:51:52Z",
+    "title": "Heart Skipped A Beat",
+    "artists": [
+      "The xx"
+    ],
+    "artist": "The xx",
+    "album": "xx",
+    "duration_ms": 242266,
+    "isrc": "GBBKS0900199",
+    "uri": "spotify:track:7ygrTWuppClAgsCa8QD5go",
+    "spotify_url": "https://open.spotify.com/track/7ygrTWuppClAgsCa8QD5go"
+  },
+  {
+    "added_at": "2026-10-22T11:54:47Z",
+    "title": "Age Of Capricorn",
+    "artists": [
+      "Boards of Canada"
+    ],
+    "artist": "Boards of Canada",
+    "album": "Inferno",
+    "duration_ms": 232550,
+    "isrc": "GBBPW2602544",
+    "uri": "spotify:track:6iQ2DAJ3fmtDzByJQAqAki",
+    "spotify_url": "https://open.spotify.com/track/6iQ2DAJ3fmtDzByJQAqAki"
+  },
+  {
+    "added_at": "2026-10-18T04:26:46Z",
+    "title": "Two Months Off",
+    "artists": [
+      "Underworld"
+    ],
+    "artist": "Underworld",
+    "album": "A Hundred Days Off",
+    "duration_ms": 548560,
+    "isrc": "GBBLK0200119",
+    "uri": "spotify:track:4zI0wuANmj9DNkBOgXU5Wh",
+    "spotify_url": "https://open.spotify.com/track/4zI0wuANmj9DNkBOgXU5Wh"
+  },
+  {
+    "added_at": "2026-10-18T04:15:43Z",
+    "title": "Come Find Me",
+    "artists": [
+      "Caribou"
+    ],
+    "artist": "Caribou",
+    "album": "Honey",
+    "duration_ms": 236332,
+    "isrc": "DED622400108",
+    "uri": "spotify:track:39hX87e2Ku7elpi5eBYZKM",
+    "spotify_url": "https://open.spotify.com/track/39hX87e2Ku7elpi5eBYZKM"
+  },
+  {
+    "added_at": "2026-10-18T04:12:49Z",
+    "title": "Oh The Sunn!",
+    "artists": [
+      "The Avalanches",
+      "Perry Farrell"
+    ],
+    "artist": "The Avalanches, Perry Farrell",
+    "album": "We Will Always Love You",
+    "duration_ms": 138213,
+    "isrc": "AUUM72000483",
+    "uri": "spotify:track:1Qth3TmxzsBYDpCRCffdZk",
+    "spotify_url": "https://open.spotify.com/track/1Qth3TmxzsBYDpCRCffdZk"
+  },
+  {
+    "added_at": "2026-10-18T03:41:10Z",
+    "title": "Far Away (feat. John Glacier & Khadija Al Hanafi)",
+    "artists": [
+      "The Avalanches",
+      "John Glacier",
+      "Khadija Al Hanafi"
+    ],
+    "artist": "The Avalanches, John Glacier, Khadija Al Hanafi",
+    "album": "No Bad Memories",
+    "duration_ms": 157373,
+    "isrc": "AUUM72600256",
+    "uri": "spotify:track:2GNcqugTEhk9ovxiX99eyB",
+    "spotify_url": "https://open.spotify.com/track/2GNcqugTEhk9ovxiX99eyB"
+  },
+  {
+    "added_at": "2026-10-18T03:37:56Z",
+    "title": "Vida (feat. Erick the Architect)",
+    "artists": [
+      "The Avalanches",
+      "Erick the Architect"
+    ],
+    "artist": "The Avalanches, Erick the Architect",
+    "album": "No Bad Memories",
+    "duration_ms": 131920,
+    "isrc": "AUUM72600253",
+    "uri": "spotify:track:7n2ILXgKyD8U04CucA54Pm",
+    "spotify_url": "https://open.spotify.com/track/7n2ILXgKyD8U04CucA54Pm"
+  },
+  {
+    "added_at": "2026-10-18T03:32:47Z",
+    "title": "Like Clockwork / Hit By Traffic (feat. Khadija Al Hanafi)",
+    "artists": [
+      "The Avalanches",
+      "Khadija Al Hanafi"
+    ],
+    "artist": "The Avalanches, Khadija Al Hanafi",
+    "album": "No Bad Memories",
+    "duration_ms": 96746,
+    "isrc": "AUUM72600250",
+    "uri": "spotify:track:11WyjqMMxFkt4QFRgcuuyA",
+    "spotify_url": "https://open.spotify.com/track/11WyjqMMxFkt4QFRgcuuyA"
+  },
+  {
+    "added_at": "2026-10-18T03:27:31Z",
+    "title": "Every Single Weekend (feat. Jamie xx)",
+    "artists": [
+      "The Avalanches",
+      "Jamie xx"
+    ],
+    "artist": "The Avalanches, Jamie xx",
+    "album": "No Bad Memories",
+    "duration_ms": 130066,
+    "isrc": "AUUM72600139",
+    "uri": "spotify:track:1wgcrcrL6yP5ssiBE8HXoH",
+    "spotify_url": "https://open.spotify.com/track/1wgcrcrL6yP5ssiBE8HXoH"
+  },
+  {
+    "added_at": "2026-10-18T03:23:12Z",
+    "title": "Together (feat. Nikki Nair, Jessy Lanza & Prentiss)",
+    "artists": [
+      "The Avalanches",
+      "Nikki Nair",
+      "Jessy Lanza",
+      "Prentiss"
+    ],
+    "artist": "The Avalanches, Nikki Nair, Jessy Lanza, Prentiss",
+    "album": "No Bad Memories",
+    "duration_ms": 198640,
+    "isrc": "AUUM72600109",
+    "uri": "spotify:track:2o9FRHJ2RfZXmEt2W0bW00",
+    "spotify_url": "https://open.spotify.com/track/2o9FRHJ2RfZXmEt2W0bW00"
+  },
+  {
     "added_at": "2026-10-13T17:38:49Z",
     "title": "An Eagle In Your Mind",
     "artists": [
@@ -8371,12 +8577,10 @@
     "added_at": "2026-04-28T06:41:40Z",
     "title": "Avatar: The Last Airbender Suite",
     "artists": [
-      "Jeremy Zuckerman",
-      "Benjamin Wynn",
       "Pablo J. Garmon",
       "Brianna Tam"
     ],
-    "artist": "Jeremy Zuckerman, Benjamin Wynn, Pablo J. Garmon, Brianna Tam",
+    "artist": "Pablo J. Garmon, Brianna Tam",
     "album": "Avatar: The Last Airbender Suite",
     "duration_ms": 220600,
     "isrc": "QZZEC2319563",
