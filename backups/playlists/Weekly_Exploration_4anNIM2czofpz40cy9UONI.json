@@ -1,12 +1,12 @@
 {
   "id": "4anNIM2czofpz40cy9UONI",
   "name": "Weekly Exploration",
-  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 39&#x2F;50 tracks remaining (11 played) · Last synced: 25 Oct 2026, 06:39 AM (UTC+6)",
+  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 34&#x2F;50 tracks remaining (16 played) · Last synced: 01 Nov 2026, 07:36 AM (UTC+6)",
   "owner": "kOzy",
   "public": true,
   "collaborative": false,
   "spotify_url": "https://open.spotify.com/playlist/4anNIM2czofpz40cy9UONI",
-  "track_count": 39,
+  "track_count": 34,
   "tracks": [
     {
       "added_at": "2026-10-20T22:46:45Z",
@@ -169,20 +169,6 @@
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
-      "title": "Black Milk",
-      "artists": [
-        "Massive Attack",
-        "Elizabeth Fraser"
-      ],
-      "artist": "Massive Attack, Elizabeth Fraser",
-      "album": "Mezzanine",
-      "duration_ms": 381666,
-      "isrc": "GBAAA9800347",
-      "uri": "spotify:track:1Rezzt36ybaT2ZbDZpv83D",
-      "spotify_url": "https://open.spotify.com/track/1Rezzt36ybaT2ZbDZpv83D"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
       "title": "Snow (Hey Oh)",
       "artists": [
         "Red Hot Chili Peppers"
@@ -245,19 +231,6 @@
       "isrc": "USSM11204981",
       "uri": "spotify:track:0sKlV58cODrjxGFOyf9IXY",
       "spotify_url": "https://open.spotify.com/track/0sKlV58cODrjxGFOyf9IXY"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Fame is a Gun",
-      "artists": [
-        "Addison Rae"
-      ],
-      "artist": "Addison Rae",
-      "album": "Addison",
-      "duration_ms": 183237,
-      "isrc": "USSM12501572",
-      "uri": "spotify:track:7B3BwNecBhKvNwSMOOl7Gk",
-      "spotify_url": "https://open.spotify.com/track/7B3BwNecBhKvNwSMOOl7Gk"
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
@@ -352,19 +325,6 @@
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
-      "title": "Love/Paranoia",
-      "artists": [
-        "Tame Impala"
-      ],
-      "artist": "Tame Impala",
-      "album": "Currents",
-      "duration_ms": 185773,
-      "isrc": "AUUM71500301",
-      "uri": "spotify:track:5h9hkYIBWTZYFRmF6Iz1gt",
-      "spotify_url": "https://open.spotify.com/track/5h9hkYIBWTZYFRmF6Iz1gt"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
       "title": "Fire for You",
       "artists": [
         "Cannons"
@@ -388,19 +348,6 @@
       "isrc": "USJT11500131",
       "uri": "spotify:track:3ZE3wv8V3w2T2f7nOCjV0N",
       "spotify_url": "https://open.spotify.com/track/3ZE3wv8V3w2T2f7nOCjV0N"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Man in the Mirror",
-      "artists": [
-        "Michael Jackson"
-      ],
-      "artist": "Michael Jackson",
-      "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
-      "duration_ms": 318687,
-      "isrc": "USSM18700004",
-      "uri": "spotify:track:2u2udGmop1z67EPpr91km7",
-      "spotify_url": "https://open.spotify.com/track/2u2udGmop1z67EPpr91km7"
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
@@ -482,19 +429,6 @@
       "isrc": "AUZS21200072",
       "uri": "spotify:track:4lvvwXG8GHhTPror8gUwIC",
       "spotify_url": "https://open.spotify.com/track/4lvvwXG8GHhTPror8gUwIC"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Iris",
-      "artists": [
-        "The Goo Goo Dolls"
-      ],
-      "artist": "The Goo Goo Dolls",
-      "album": "100 Greatest Driving Songs",
-      "duration_ms": 289906,
-      "isrc": "USWB10704707",
-      "uri": "spotify:track:6vZ0SkAw8X46gpY6masmsH",
-      "spotify_url": "https://open.spotify.com/track/6vZ0SkAw8X46gpY6masmsH"
     },
     {
       "added_at": "2026-10-20T22:46:45Z",

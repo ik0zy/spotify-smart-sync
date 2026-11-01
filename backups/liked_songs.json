@@ -1,5 +1,176 @@
 [
   {
+    "added_at": "2026-10-29T11:49:36Z",
+    "title": "Woods",
+    "artists": [
+      "Magnolian"
+    ],
+    "artist": "Magnolian",
+    "album": "Supermarket Daydreams",
+    "duration_ms": 211403,
+    "isrc": "QZTB62560581",
+    "uri": "spotify:track:0aOgNpAeUV4SlVLmJimK6p",
+    "spotify_url": "https://open.spotify.com/track/0aOgNpAeUV4SlVLmJimK6p"
+  },
+  {
+    "added_at": "2026-10-29T11:38:45Z",
+    "title": "Indigo",
+    "artists": [
+      "Magnolian"
+    ],
+    "artist": "Magnolian",
+    "album": "Death Stranding 2 (Songs from the Video Game)",
+    "duration_ms": 279066,
+    "isrc": "CACWV1920386",
+    "uri": "spotify:track:4kk0KjJJRTIGoYXo3EFaod",
+    "spotify_url": "https://open.spotify.com/track/4kk0KjJJRTIGoYXo3EFaod"
+  },
+  {
+    "added_at": "2026-10-28T10:52:09Z",
+    "title": "Black Milk",
+    "artists": [
+      "Massive Attack",
+      "Elizabeth Fraser"
+    ],
+    "artist": "Massive Attack, Elizabeth Fraser",
+    "album": "Mezzanine",
+    "duration_ms": 381666,
+    "isrc": "GBAAA9800347",
+    "uri": "spotify:track:1Rezzt36ybaT2ZbDZpv83D",
+    "spotify_url": "https://open.spotify.com/track/1Rezzt36ybaT2ZbDZpv83D"
+  },
+  {
+    "added_at": "2026-10-26T17:59:19Z",
+    "title": "Policy of Truth",
+    "artists": [
+      "Depeche Mode"
+    ],
+    "artist": "Depeche Mode",
+    "album": "Violator (Deluxe)",
+    "duration_ms": 295280,
+    "isrc": "GBAJH0600293",
+    "uri": "spotify:track:0Mb20VmqR2lvtgbEermW2v",
+    "spotify_url": "https://open.spotify.com/track/0Mb20VmqR2lvtgbEermW2v"
+  },
+  {
+    "added_at": "2026-10-26T17:39:39Z",
+    "title": "Minus Sixty One",
+    "artists": [
+      "Woodkid"
+    ],
+    "artist": "Woodkid",
+    "album": "S16",
+    "duration_ms": 316213,
+    "isrc": "FRUM72000673",
+    "uri": "spotify:track:5BkH8IbBjyf8QdEKtc0plV",
+    "spotify_url": "https://open.spotify.com/track/5BkH8IbBjyf8QdEKtc0plV"
+  },
+  {
+    "added_at": "2026-10-26T17:39:24Z",
+    "title": "To the Wilder",
+    "artists": [
+      "Woodkid"
+    ],
+    "artist": "Woodkid",
+    "album": "WOODKID FOR DEATH STRANDING 2: ON THE BEACH",
+    "duration_ms": 279053,
+    "isrc": "FRPZ92506740",
+    "uri": "spotify:track:5xjkxF6sKG9ANZuicTXWVm",
+    "spotify_url": "https://open.spotify.com/track/5xjkxF6sKG9ANZuicTXWVm"
+  },
+  {
+    "added_at": "2026-10-26T17:38:56Z",
+    "title": "Any Love of Any Kind feat. Bryce Dessner",
+    "artists": [
+      "Woodkid",
+      "Bryce Dessner"
+    ],
+    "artist": "Woodkid, Bryce Dessner",
+    "album": "WOODKID FOR DEATH STRANDING 2: ON THE BEACH",
+    "duration_ms": 234146,
+    "isrc": "FRPZ92516400",
+    "uri": "spotify:track:2W3G0fWI8XS9uj4FcSb4hT",
+    "spotify_url": "https://open.spotify.com/track/2W3G0fWI8XS9uj4FcSb4hT"
+  },
+  {
+    "added_at": "2026-10-26T17:38:21Z",
+    "title": "Story of Rainy",
+    "artists": [
+      "Woodkid"
+    ],
+    "artist": "Woodkid",
+    "album": "WOODKID FOR DEATH STRANDING 2: ON THE BEACH",
+    "duration_ms": 239493,
+    "isrc": "FRPZ92516420",
+    "uri": "spotify:track:3fFF8FBgSfnTGxYKAMqLxj",
+    "spotify_url": "https://open.spotify.com/track/3fFF8FBgSfnTGxYKAMqLxj"
+  },
+  {
+    "added_at": "2026-10-26T17:38:12Z",
+    "title": "Amekara Nijie",
+    "artists": [
+      "Woodkid"
+    ],
+    "artist": "Woodkid",
+    "album": "WOODKID FOR DEATH STRANDING 2: ON THE BEACH",
+    "duration_ms": 73080,
+    "isrc": "FRPZ92516470",
+    "uri": "spotify:track:2fF3Gx9HoWBHNChzZqrFcY",
+    "spotify_url": "https://open.spotify.com/track/2fF3Gx9HoWBHNChzZqrFcY"
+  },
+  {
+    "added_at": "2026-10-26T17:36:25Z",
+    "title": "Rain Drops Keep Falling on My Head",
+    "artists": [
+      "B.J. Thomas"
+    ],
+    "artist": "B.J. Thomas",
+    "album": "Mama... Best of B.J. Thomas",
+    "duration_ms": 182857,
+    "isrc": "UKU6H1935311",
+    "uri": "spotify:track:0sKymIftfpTNp62P4oTvTY",
+    "spotify_url": "https://open.spotify.com/track/0sKymIftfpTNp62P4oTvTY"
+  },
+  {
+    "added_at": "2026-10-26T15:50:12Z",
+    "title": "Man in the Mirror",
+    "artists": [
+      "Michael Jackson"
+    ],
+    "artist": "Michael Jackson",
+    "album": "HIStory - PAST, PRESENT AND FUTURE - BOOK I",
+    "duration_ms": 318687,
+    "isrc": "USSM18700004",
+    "uri": "spotify:track:2u2udGmop1z67EPpr91km7",
+    "spotify_url": "https://open.spotify.com/track/2u2udGmop1z67EPpr91km7"
+  },
+  {
+    "added_at": "2026-10-26T15:37:40Z",
+    "title": "Horizon Dreamer",
+    "artists": [
+      "Daichi Miura"
+    ],
+    "artist": "Daichi Miura",
+    "album": "Horizon Dreamer",
+    "duration_ms": 217900,
+    "isrc": "JPB602402939",
+    "uri": "spotify:track:6LlUyPPQ3nHa8odNOXpoh7",
+    "spotify_url": "https://open.spotify.com/track/6LlUyPPQ3nHa8odNOXpoh7"
+  },
+  {
+    "added_at": "2026-10-26T15:30:37Z",
+    "title": "Minus Sixty One",
+    "artists": [
+      "Woodkid"
+    ],
+    "artist": "Woodkid",
+    "album": "WOODKID FOR DEATH STRANDING 2: ON THE BEACH",
+    "duration_ms": 315413,
+    "isrc": "FRUM72000673",
+    "uri": "spotify:track:3CSjSyCHFWka3dFKLPBoMi",
+    "spotify_url": "https://open.spotify.com/track/3CSjSyCHFWka3dFKLPBoMi"
+  },
+  {
     "added_at": "2026-10-24T06:20:32Z",
     "title": "Sleepyhead",
     "artists": [
