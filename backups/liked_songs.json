@@ -1,5 +1,125 @@
 [
   {
+    "added_at": "2026-11-07T18:18:42Z",
+    "title": "That’s So True - Live From Radio City Music Hall",
+    "artists": [
+      "Gracie Abrams"
+    ],
+    "artist": "Gracie Abrams",
+    "album": "That’s So True (Live From Radio City Music Hall)",
+    "duration_ms": 194199,
+    "isrc": "USUG12404428",
+    "uri": "spotify:track:6PU7QGEs8f4VECOUV0ZPrX",
+    "spotify_url": "https://open.spotify.com/track/6PU7QGEs8f4VECOUV0ZPrX"
+  },
+  {
+    "added_at": "2026-11-07T03:15:24Z",
+    "title": "Something Just Like This",
+    "artists": [
+      "The Chainsmokers",
+      "Coldplay"
+    ],
+    "artist": "The Chainsmokers, Coldplay",
+    "album": "Something Just Like This",
+    "duration_ms": 247626,
+    "isrc": "USQX91700278",
+    "uri": "spotify:track:1dNIEtp7AY3oDAKCGg2XkH",
+    "spotify_url": "https://open.spotify.com/track/1dNIEtp7AY3oDAKCGg2XkH"
+  },
+  {
+    "added_at": "2026-11-05T18:11:13Z",
+    "title": "Spies",
+    "artists": [
+      "Coldplay"
+    ],
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "duration_ms": 318773,
+    "isrc": "GBAYE0000568",
+    "uri": "spotify:track:2mLgOcRkEgq89j8WstUpui",
+    "spotify_url": "https://open.spotify.com/track/2mLgOcRkEgq89j8WstUpui"
+  },
+  {
+    "added_at": "2026-11-05T11:50:06Z",
+    "title": "The Bay",
+    "artists": [
+      "Metronomy"
+    ],
+    "artist": "Metronomy",
+    "album": "The English Riviera",
+    "duration_ms": 290173,
+    "isrc": "GBMVH1100060",
+    "uri": "spotify:track:2akjLHnHjDGsgqxuf48VYs",
+    "spotify_url": "https://open.spotify.com/track/2akjLHnHjDGsgqxuf48VYs"
+  },
+  {
+    "added_at": "2026-11-05T11:48:03Z",
+    "title": "Fuck My Computer",
+    "artists": [
+      "Ninajirachi"
+    ],
+    "artist": "Ninajirachi",
+    "album": "I Love My Computer",
+    "duration_ms": 190577,
+    "isrc": "QM6N22591382",
+    "uri": "spotify:track:5ZbztTcvj6QWWbeYsL4GTa",
+    "spotify_url": "https://open.spotify.com/track/5ZbztTcvj6QWWbeYsL4GTa"
+  },
+  {
+    "added_at": "2026-11-05T11:21:27Z",
+    "title": "Titanium (feat. Sia)",
+    "artists": [
+      "David Guetta",
+      "Sia"
+    ],
+    "artist": "David Guetta, Sia",
+    "album": "Nothing but the Beat (Ultimate Edition)",
+    "duration_ms": 245040,
+    "isrc": "GB28K1100036",
+    "uri": "spotify:track:0TDLuuLlV54CkRRUOahJb4",
+    "spotify_url": "https://open.spotify.com/track/0TDLuuLlV54CkRRUOahJb4"
+  },
+  {
+    "added_at": "2026-11-05T10:58:31Z",
+    "title": "HALCYON + ON + ON",
+    "artists": [
+      "Orbital"
+    ],
+    "artist": "Orbital",
+    "album": "Orbital 2",
+    "duration_ms": 567106,
+    "isrc": "GBAAP9500471",
+    "uri": "spotify:track:5xcunlfaZvD9BDQsLONI7A",
+    "spotify_url": "https://open.spotify.com/track/5xcunlfaZvD9BDQsLONI7A"
+  },
+  {
+    "added_at": "2026-11-03T06:06:37Z",
+    "title": "All The Stars (with SZA) - From \"Black Panther: The Album\"",
+    "artists": [
+      "Kendrick Lamar",
+      "SZA"
+    ],
+    "artist": "Kendrick Lamar, SZA",
+    "album": "All The Stars (with SZA)",
+    "duration_ms": 235540,
+    "isrc": "USUM71713947",
+    "uri": "spotify:track:66kQ7wr4d2LwwSjr7HXcyr",
+    "spotify_url": "https://open.spotify.com/track/66kQ7wr4d2LwwSjr7HXcyr"
+  },
+  {
+    "added_at": "2026-11-03T05:50:47Z",
+    "title": "Team",
+    "artists": [
+      "Lorde"
+    ],
+    "artist": "Lorde",
+    "album": "Pure Heroine",
+    "duration_ms": 193058,
+    "isrc": "NZUM71300124",
+    "uri": "spotify:track:3G6hD9B2ZHOsgf4WfNu7X1",
+    "spotify_url": "https://open.spotify.com/track/3G6hD9B2ZHOsgf4WfNu7X1"
+  },
+  {
     "added_at": "2026-10-29T11:49:36Z",
     "title": "Woods",
     "artists": [
@@ -21710,7 +21830,7 @@
   },
   {
     "added_at": "2026-04-26T20:35:00Z",
-    "title": "Lady - Hear Me Tonight",
+    "title": "Lady (Hear Me Tonight)",
     "artists": [
       "Modjo"
     ],
@@ -26806,7 +26926,7 @@
     ],
     "artist": "my bloody valentine",
     "album": "loveless",
-    "duration_ms": 256573,
+    "duration_ms": 256680,
     "isrc": "GBCEL2000150",
     "uri": "spotify:track:1KKuoYESWoUGsau6YYoEMl",
     "spotify_url": "https://open.spotify.com/track/1KKuoYESWoUGsau6YYoEMl"
@@ -30464,19 +30584,6 @@
     "isrc": "JPPC01301499",
     "uri": "spotify:track:57z8nLE6nNrh9n7rpD9hHn",
     "spotify_url": "https://open.spotify.com/track/57z8nLE6nNrh9n7rpD9hHn"
-  },
-  {
-    "added_at": "2026-04-25T21:18:20Z",
-    "title": "Shingeki St - Hrn- Egt 20130629 Kyojin",
-    "artists": [
-      "Sawano Hiroyuki"
-    ],
-    "artist": "Sawano Hiroyuki",
-    "album": "TV Anime \"Attack on Titan Season 2\" (Original Soundtrack)",
-    "duration_ms": 301600,
-    "isrc": "JPPC01301490",
-    "uri": "spotify:track:7gXsY8ovxqeHelt1WwdUki",
-    "spotify_url": "https://open.spotify.com/track/7gXsY8ovxqeHelt1WwdUki"
   },
   {
     "added_at": "2026-04-25T21:16:40Z",
@@ -36603,7 +36710,7 @@
     ],
     "artist": "my bloody valentine",
     "album": "loveless",
-    "duration_ms": 251946,
+    "duration_ms": 251920,
     "isrc": "GBCEL2000154",
     "uri": "spotify:track:2KylN9C0wNbzLgZNTG9oiU",
     "spotify_url": "https://open.spotify.com/track/2KylN9C0wNbzLgZNTG9oiU"

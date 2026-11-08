@@ -1,12 +1,12 @@
 {
   "id": "4anNIM2czofpz40cy9UONI",
   "name": "Weekly Exploration",
-  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 34&#x2F;50 tracks remaining (16 played) · Last synced: 01 Nov 2026, 07:36 AM (UTC+6)",
+  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 33&#x2F;50 tracks remaining (17 played) · Last synced: 08 Nov 2026, 09:05 AM (UTC+6)",
   "owner": "kOzy",
   "public": true,
   "collaborative": false,
   "spotify_url": "https://open.spotify.com/playlist/4anNIM2czofpz40cy9UONI",
-  "track_count": 34,
+  "track_count": 33,
   "tracks": [
     {
       "added_at": "2026-10-20T22:46:45Z",
@@ -335,19 +335,6 @@
       "isrc": "USSM12004811",
       "uri": "spotify:track:4o0LyB69tylqDG6eTGhmig",
       "spotify_url": "https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Life on Mars? - 2015 Remaster",
-      "artists": [
-        "David Bowie"
-      ],
-      "artist": "David Bowie",
-      "album": "Hunky Dory (2015 Remaster)",
-      "duration_ms": 235986,
-      "isrc": "USJT11500131",
-      "uri": "spotify:track:3ZE3wv8V3w2T2f7nOCjV0N",
-      "spotify_url": "https://open.spotify.com/track/3ZE3wv8V3w2T2f7nOCjV0N"
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
