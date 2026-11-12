@@ -1,0 +1,31 @@
+name: Create Remy Top 100 Playlist
+
+on:
+  workflow_dispatch:
+
+jobs:
+  create_playlist:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    env:
+      SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+      SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+      SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+      CSV_PATH: remy_top_100_songs.csv
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Create Remy Playlist
+        run: python create_remy_playlist.py
