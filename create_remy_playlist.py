@@ -173,14 +173,22 @@ def main():
     # 1. Create Playlist
     playlist_name = "Remy Top 100"
     description = "Remy's Top 100 Songs ranked from #1 to #100."
-    print(f"[Spotify] Creating new public playlist: '{playlist_name}' …")
-    new_playlist = spotify_retry(
-        sp.user_playlist_create,
-        user=user_id,
-        name=playlist_name,
-        public=True,
-        description=description,
-    )
+    print(f"[Spotify] Creating new playlist: '{playlist_name}' …")
+    try:
+        new_playlist = spotify_retry(
+            sp.current_user_playlist_create,
+            name=playlist_name,
+            public=True,
+            description=description,
+        )
+    except Exception as exc:
+        print(f"[Spotify] Could not create public playlist ({exc}), attempting private …")
+        new_playlist = spotify_retry(
+            sp.current_user_playlist_create,
+            name=playlist_name,
+            public=False,
+            description=description,
+        )
     playlist_id = new_playlist["id"]
     playlist_url = new_playlist.get("external_urls", {}).get("spotify")
     print(f"[Spotify] Created playlist '{playlist_name}' successfully!")
