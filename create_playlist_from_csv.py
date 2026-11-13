@@ -92,7 +92,13 @@ def _title_norm_forms(title: str) -> set[str]:
     forms: set[str] = set()
     candidates = list(title_variants(title)) + _extract_paren_alternatives(title)
     for cand in candidates:
-        for form in (cand, cand.replace("-", " "), cand.replace("/", " ")):
+        for form in (
+            cand,
+            cand.replace("-", " "),
+            cand.replace("/", " "),
+            cand.replace(".", " "),
+            re.sub(r"[-/.]", " ", cand),
+        ):
             n = normalise(form)
             if n:
                 forms.add(n)
@@ -157,8 +163,8 @@ def build_search_queries(title: str, artist: str) -> list[str]:
     """Generate ordered Spotify search queries from strict to permissive."""
     bare_title = re.sub(r"\s*[\(\[][^)\]]*[\)\]]", "", title).strip()
     paren_alts = _extract_paren_alternatives(title)
-    clean_punct_title = re.sub(r"\s+", " ", title.replace("+", " ").replace("/", " ").replace("-", " ")).strip()
-    clean_punct_bare = re.sub(r"\s+", " ", bare_title.replace("+", " ").replace("/", " ").replace("-", " ")).strip()
+    clean_punct_title = re.sub(r"\s+", " ", title.replace("+", " ").replace("/", " ").replace("-", " ").replace(".", " ")).strip()
+    clean_punct_bare = re.sub(r"\s+", " ", bare_title.replace("+", " ").replace("/", " ").replace("-", " ").replace(".", " ")).strip()
     clean_artist = re.sub(r"\s+", " ", artist.replace("-", " ")).strip()
 
     raw_queries = [
@@ -169,6 +175,7 @@ def build_search_queries(title: str, artist: str) -> list[str]:
         f"{artist} {title}",
         f"{artist} {bare_title}" if bare_title and bare_title != title else "",
         *[f"{artist} {alt}" for alt in paren_alts],
+        f'"{clean_punct_bare}" {clean_artist}' if clean_punct_bare else "",
         f"{clean_artist} {clean_punct_bare}" if clean_punct_bare else "",
     ]
 

@@ -76,3 +76,17 @@ def test_radiohead_parenthetical_subtitle_match():
 def test_unrelated_track_by_same_artist_is_rejected():
     unrelated = _item("Pink", ["Boris"], 60)
     assert score_candidate("Flood", "Boris", unrelated) is None
+
+
+def test_period_spacing_variants_match():
+    shook_ones = _item("Shook Ones, Pt. II", ["Mobb Deep"], 78)
+    result = score_candidate("Shook Ones Pt.II", "Mobb Deep", shook_ones)
+    assert result is not None
+    score, match_type = result
+    assert match_type == "exact"
+    assert score > 100
+
+    invalid_litter = _item("Invalid Litter Dept.", ["At the Drive-In"], 55)
+    result2 = score_candidate("Invalid Litter Dept.", "At the Drive-In", invalid_litter)
+    assert result2 is not None
+    assert result2[1] == "exact"
