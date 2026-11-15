@@ -1,12 +1,12 @@
 {
   "id": "4anNIM2czofpz40cy9UONI",
   "name": "Weekly Exploration",
-  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 33&#x2F;50 tracks remaining (17 played) · Last synced: 08 Nov 2026, 09:05 AM (UTC+6)",
+  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 30&#x2F;50 tracks remaining (20 played) · Last synced: 15 Nov 2026, 08:14 AM (UTC+6)",
   "owner": "kOzy",
   "public": true,
   "collaborative": false,
   "spotify_url": "https://open.spotify.com/playlist/4anNIM2czofpz40cy9UONI",
-  "track_count": 33,
+  "track_count": 30,
   "tracks": [
     {
       "added_at": "2026-10-20T22:46:45Z",
@@ -142,20 +142,6 @@
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
-      "title": "Ghost Town",
-      "artists": [
-        "Kanye West",
-        "PARTYNEXTDOOR"
-      ],
-      "artist": "Kanye West, PARTYNEXTDOOR",
-      "album": "ye",
-      "duration_ms": 271386,
-      "isrc": "USUM71807761",
-      "uri": "spotify:track:7vgTNTaEz3CsBZ1N4YQalM",
-      "spotify_url": "https://open.spotify.com/track/7vgTNTaEz3CsBZ1N4YQalM"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
       "title": "Holiday",
       "artists": [
         "Green Day"
@@ -166,19 +152,6 @@
       "isrc": "USRE10400984",
       "uri": "spotify:track:4VgEM12OeaN3GyBV487Me7",
       "spotify_url": "https://open.spotify.com/track/4VgEM12OeaN3GyBV487Me7"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Snow (Hey Oh)",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ],
-      "artist": "Red Hot Chili Peppers",
-      "album": "Stadium Arcadium",
-      "duration_ms": 334666,
-      "isrc": "USWB10601591",
-      "uri": "spotify:track:2aibwv5hGXSgw7Yru8IYTO",
-      "spotify_url": "https://open.spotify.com/track/2aibwv5hGXSgw7Yru8IYTO"
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
@@ -205,19 +178,6 @@
       "isrc": "GBAHT1000047",
       "uri": "spotify:track:3SJWVMRwk5z4Uaff7kGs0d",
       "spotify_url": "https://open.spotify.com/track/3SJWVMRwk5z4Uaff7kGs0d"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Basket Case",
-      "artists": [
-        "Green Day"
-      ],
-      "artist": "Green Day",
-      "album": "Dookie",
-      "duration_ms": 181533,
-      "isrc": "USRE19900151",
-      "uri": "spotify:track:6L89mwZXSOwYl76YXfX13s",
-      "spotify_url": "https://open.spotify.com/track/6L89mwZXSOwYl76YXfX13s"
     },
     {
       "added_at": "2026-10-20T22:46:45Z",
