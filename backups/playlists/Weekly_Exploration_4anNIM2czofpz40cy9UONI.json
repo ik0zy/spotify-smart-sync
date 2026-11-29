@@ -1,343 +1,108 @@
 {
   "id": "4anNIM2czofpz40cy9UONI",
   "name": "Weekly Exploration",
-  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-10-19 Mon · 30&#x2F;50 tracks remaining (20 played) · Last synced: 22 Nov 2026, 07:44 AM (UTC+6)",
+  "description": "ListenBrainz: Weekly Exploration for ikOzy, week of 2026-11-02 Mon · 50&#x2F;50 tracks remaining (0 played) · Last synced: 29 Nov 2026, 06:53 AM (UTC+6)",
   "owner": "kOzy",
   "public": true,
   "collaborative": false,
   "spotify_url": "https://open.spotify.com/playlist/4anNIM2czofpz40cy9UONI",
-  "track_count": 30,
+  "track_count": 50,
   "tracks": [
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Help I'm Alive",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "NUEVAYoL",
       "artists": [
-        "Metric"
+        "Bad Bunny"
       ],
-      "artist": "Metric",
-      "album": "Fantasies",
-      "duration_ms": 286013,
-      "isrc": "CARB70901901",
-      "uri": "spotify:track:0cahtHEywK64NSWqm2SDTi",
-      "spotify_url": "https://open.spotify.com/track/0cahtHEywK64NSWqm2SDTi"
+      "artist": "Bad Bunny",
+      "album": "DeBÍ TiRAR MáS FOToS",
+      "duration_ms": 183685,
+      "isrc": "QMFMF2447055",
+      "uri": "spotify:track:5TFD2bmFKGhoCRbX61nXY5",
+      "spotify_url": "https://open.spotify.com/track/5TFD2bmFKGhoCRbX61nXY5"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Die With A Smile",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Obstacle 1",
       "artists": [
-        "Lady Gaga",
-        "Bruno Mars"
+        "Interpol"
       ],
-      "artist": "Lady Gaga, Bruno Mars",
-      "album": "Die With A Smile",
-      "duration_ms": 251667,
-      "isrc": "USUM72409273",
-      "uri": "spotify:track:2plbrEY59IikOBgBGLjaoe",
-      "spotify_url": "https://open.spotify.com/track/2plbrEY59IikOBgBGLjaoe"
+      "artist": "Interpol",
+      "album": "Turn On The Bright Lights",
+      "duration_ms": 251293,
+      "isrc": "USMTD0254502",
+      "uri": "spotify:track:1ZBqJilDGBVYktvlCEo9jC",
+      "spotify_url": "https://open.spotify.com/track/1ZBqJilDGBVYktvlCEo9jC"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Feel Good Inc.",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Still into You",
       "artists": [
-        "Gorillaz",
-        "De La Soul"
+        "Paramore"
       ],
-      "artist": "Gorillaz, De La Soul",
-      "album": "Demon Days",
-      "duration_ms": 222640,
-      "isrc": "GBAYE0500172",
-      "uri": "spotify:track:0d28khcov6AiegSCpG5TuT",
-      "spotify_url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT"
+      "artist": "Paramore",
+      "album": "Paramore",
+      "duration_ms": 216013,
+      "isrc": "USAT21300012",
+      "uri": "spotify:track:1yjY7rpaAQvKwpdUliHx0d",
+      "spotify_url": "https://open.spotify.com/track/1yjY7rpaAQvKwpdUliHx0d"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Gooey",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Take Me Out",
       "artists": [
-        "Glass Animals"
+        "Franz Ferdinand"
       ],
-      "artist": "Glass Animals",
-      "album": "ZABA",
-      "duration_ms": 289306,
-      "isrc": "GBUM71400655",
-      "uri": "spotify:track:1gk3FhAV07q9Jg77UxnVjX",
-      "spotify_url": "https://open.spotify.com/track/1gk3FhAV07q9Jg77UxnVjX"
+      "artist": "Franz Ferdinand",
+      "album": "Franz Ferdinand",
+      "duration_ms": 237026,
+      "isrc": "GBCEL0300192",
+      "uri": "spotify:track:20I8RduZC2PWMWTDCZuuAN",
+      "spotify_url": "https://open.spotify.com/track/20I8RduZC2PWMWTDCZuuAN"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Smack My Bitch Up",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Crazy",
       "artists": [
-        "The Prodigy"
+        "Gnarls Barkley",
+        "CeeLo Green",
+        "Danger Mouse"
       ],
-      "artist": "The Prodigy",
-      "album": "The Fat of the Land",
-      "duration_ms": 343386,
-      "isrc": "GBBKS9700073",
-      "uri": "spotify:track:48vDCZIRmrFO33fH4QU4ij",
-      "spotify_url": "https://open.spotify.com/track/48vDCZIRmrFO33fH4QU4ij"
+      "artist": "Gnarls Barkley, CeeLo Green, Danger Mouse",
+      "album": "St. Elsewhere",
+      "duration_ms": 177933,
+      "isrc": "GBAHT0600202",
+      "uri": "spotify:track:1vxw6aYJls2oq3gW0DujAo",
+      "spotify_url": "https://open.spotify.com/track/1vxw6aYJls2oq3gW0DujAo"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Pain",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Under Your Spell",
       "artists": [
-        "PinkPantheress"
+        "Snow Strippers"
       ],
-      "artist": "PinkPantheress",
-      "album": "to hell with it",
-      "duration_ms": 98544,
-      "isrc": "QZFZ52145391",
-      "uri": "spotify:track:4S4QJfBGGrC8jRIjJHf1Ka",
-      "spotify_url": "https://open.spotify.com/track/4S4QJfBGGrC8jRIjJHf1Ka"
+      "artist": "Snow Strippers",
+      "album": "April Mixtape 3",
+      "duration_ms": 218500,
+      "isrc": "QM4TX2342919",
+      "uri": "spotify:track:5q0N5SaFhROG9UQiPukv9p",
+      "spotify_url": "https://open.spotify.com/track/5q0N5SaFhROG9UQiPukv9p"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Sober to Death",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Relax, Take It Easy",
       "artists": [
-        "Car Seat Headrest"
+        "MIKA"
       ],
-      "artist": "Car Seat Headrest",
-      "album": "Twin Fantasy",
-      "duration_ms": 304427,
-      "isrc": "USMTD1710362",
-      "uri": "spotify:track:6kOHjAOLz9IvUiRGf72Kec",
-      "spotify_url": "https://open.spotify.com/track/6kOHjAOLz9IvUiRGf72Kec"
+      "artist": "MIKA",
+      "album": "Life In Cartoon Motion",
+      "duration_ms": 270000,
+      "isrc": "USC7R0600114",
+      "uri": "spotify:track:0KM2y796j63t5RHhvRUxld",
+      "spotify_url": "https://open.spotify.com/track/0KM2y796j63t5RHhvRUxld"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Born Slippy (Nuxx)",
-      "artists": [
-        "Underworld"
-      ],
-      "artist": "Underworld",
-      "album": "1992 - 2012",
-      "duration_ms": 456480,
-      "isrc": "UK7EF9500001",
-      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC",
-      "spotify_url": "https://open.spotify.com/track/7xQYVjs4wZNdCwO0EeAWMC"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Skyfall",
-      "artists": [
-        "Adele"
-      ],
-      "artist": "Adele",
-      "album": "Skyfall",
-      "duration_ms": 286081,
-      "isrc": "GBBKS1200164",
-      "uri": "spotify:track:6VObnIkLVruX4UVyxWhlqm",
-      "spotify_url": "https://open.spotify.com/track/6VObnIkLVruX4UVyxWhlqm"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Roundabout - 2024 Remaster",
-      "artists": [
-        "Yes"
-      ],
-      "artist": "Yes",
-      "album": "Fragile (Super Deluxe)",
-      "duration_ms": 516245,
-      "isrc": "USRH12302535",
-      "uri": "spotify:track:466C6kwoJHLUJ8VHG98hCY",
-      "spotify_url": "https://open.spotify.com/track/466C6kwoJHLUJ8VHG98hCY"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Holiday",
-      "artists": [
-        "Green Day"
-      ],
-      "artist": "Green Day",
-      "album": "Greatest Hits: God's Favorite Band",
-      "duration_ms": 232680,
-      "isrc": "USRE10400984",
-      "uri": "spotify:track:4VgEM12OeaN3GyBV487Me7",
-      "spotify_url": "https://open.spotify.com/track/4VgEM12OeaN3GyBV487Me7"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Run Boy Run",
-      "artists": [
-        "Woodkid"
-      ],
-      "artist": "Woodkid",
-      "album": "The Golden Age",
-      "duration_ms": 213266,
-      "isrc": "FR4DI1200110",
-      "uri": "spotify:track:0boS4e6uXwp3zAvz1mLxZS",
-      "spotify_url": "https://open.spotify.com/track/0boS4e6uXwp3zAvz1mLxZS"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Spanish Sahara",
-      "artists": [
-        "Foals"
-      ],
-      "artist": "Foals",
-      "album": "Total Life Forever",
-      "duration_ms": 409560,
-      "isrc": "GBAHT1000047",
-      "uri": "spotify:track:3SJWVMRwk5z4Uaff7kGs0d",
-      "spotify_url": "https://open.spotify.com/track/3SJWVMRwk5z4Uaff7kGs0d"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "The Way You Make Me Feel - 2012 Remaster",
-      "artists": [
-        "Michael Jackson"
-      ],
-      "artist": "Michael Jackson",
-      "album": "Bad 25th Anniversary",
-      "duration_ms": 298121,
-      "isrc": "USSM11204981",
-      "uri": "spotify:track:0sKlV58cODrjxGFOyf9IXY",
-      "spotify_url": "https://open.spotify.com/track/0sKlV58cODrjxGFOyf9IXY"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Dark Red",
-      "artists": [
-        "Steve Lacy"
-      ],
-      "artist": "Steve Lacy",
-      "album": "Dark Red",
-      "duration_ms": 173104,
-      "isrc": "GBKPL1778015",
-      "uri": "spotify:track:3EaJDYHA0KnX88JvDhL9oa",
-      "spotify_url": "https://open.spotify.com/track/3EaJDYHA0KnX88JvDhL9oa"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "SLOW DANCING IN THE DARK",
-      "artists": [
-        "Joji"
-      ],
-      "artist": "Joji",
-      "album": "BALLADS 1",
-      "duration_ms": 209273,
-      "isrc": "ZZOPM1800452",
-      "uri": "spotify:track:6rY5FAWxCdAGllYEOZMbjW",
-      "spotify_url": "https://open.spotify.com/track/6rY5FAWxCdAGllYEOZMbjW"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Self Aware",
-      "artists": [
-        "Temper City"
-      ],
-      "artist": "Temper City",
-      "album": "Self Aware",
-      "duration_ms": 180740,
-      "isrc": "QZHN52696246",
-      "uri": "spotify:track:4qW3BbQAwZsrnu8a3ZRdyT",
-      "spotify_url": "https://open.spotify.com/track/4qW3BbQAwZsrnu8a3ZRdyT"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "It Ain't Over 'Til It's Over",
-      "artists": [
-        "Lenny Kravitz"
-      ],
-      "artist": "Lenny Kravitz",
-      "album": "Mama Said",
-      "duration_ms": 242640,
-      "isrc": "USVI29100003",
-      "uri": "spotify:track:6VnpKLtfNH4Dk09YSGPSyR",
-      "spotify_url": "https://open.spotify.com/track/6VnpKLtfNH4Dk09YSGPSyR"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Sign of the Times",
-      "artists": [
-        "Harry Styles"
-      ],
-      "artist": "Harry Styles",
-      "album": "Harry Styles",
-      "duration_ms": 340706,
-      "isrc": "USSM11703595",
-      "uri": "spotify:track:5Ohxk2dO5COHF1krpoPigN",
-      "spotify_url": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Gold Guns Girls",
-      "artists": [
-        "Metric"
-      ],
-      "artist": "Metric",
-      "album": "Fantasies",
-      "duration_ms": 245280,
-      "isrc": "CARB70901905",
-      "uri": "spotify:track:6JhUq57XpJeNMxboI4Ne3S",
-      "spotify_url": "https://open.spotify.com/track/6JhUq57XpJeNMxboI4Ne3S"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Sugar for the Pill",
-      "artists": [
-        "Slowdive"
-      ],
-      "artist": "Slowdive",
-      "album": "Slowdive",
-      "duration_ms": 270918,
-      "isrc": "USJ5G1713204",
-      "uri": "spotify:track:0eVz3hV2xOXdneGpnWDFpb",
-      "spotify_url": "https://open.spotify.com/track/0eVz3hV2xOXdneGpnWDFpb"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Fire for You",
-      "artists": [
-        "Cannons"
-      ],
-      "artist": "Cannons",
-      "album": "Shadows",
-      "duration_ms": 231825,
-      "isrc": "USSM12004811",
-      "uri": "spotify:track:4o0LyB69tylqDG6eTGhmig",
-      "spotify_url": "https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Two Weeks",
-      "artists": [
-        "Grizzly Bear"
-      ],
-      "artist": "Grizzly Bear",
-      "album": "Veckatimest",
-      "duration_ms": 246213,
-      "isrc": "GBBPW0900065",
-      "uri": "spotify:track:04uR2cdkgiaLIzebPcs25m",
-      "spotify_url": "https://open.spotify.com/track/04uR2cdkgiaLIzebPcs25m"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Hide and Seek",
-      "artists": [
-        "Imogen Heap"
-      ],
-      "artist": "Imogen Heap",
-      "album": "Speak for Yourself (Deluxe Version)",
-      "duration_ms": 268488,
-      "isrc": "GBJPX0500005",
-      "uri": "spotify:track:2tej1KSqNuxwywIpY1rDRc",
-      "spotify_url": "https://open.spotify.com/track/2tej1KSqNuxwywIpY1rDRc"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "STORM II",
-      "artists": [
-        "GENER8ION",
-        "Yung Lean"
-      ],
-      "artist": "GENER8ION, Yung Lean",
-      "album": "STORM",
-      "duration_ms": 173433,
-      "isrc": "FRDWM2600170",
-      "uri": "spotify:track:0FZd4IaxB12sUTKSUUGwWq",
-      "spotify_url": "https://open.spotify.com/track/0FZd4IaxB12sUTKSUUGwWq"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
+      "added_at": "2026-11-22T16:53:20Z",
       "title": "DNA.",
       "artists": [
         "Kendrick Lamar"
@@ -350,20 +115,180 @@
       "spotify_url": "https://open.spotify.com/track/6HZILIRieu8S0iqY8kIKhj"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "HUMBLE.",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "That's My Floor",
       "artists": [
-        "Kendrick Lamar"
+        "Magdalena Bay"
       ],
-      "artist": "Kendrick Lamar",
-      "album": "DAMN.",
-      "duration_ms": 177000,
-      "isrc": "USUM71703085",
-      "uri": "spotify:track:7KXjTSCq5nL1LoYtL7XAwS",
-      "spotify_url": "https://open.spotify.com/track/7KXjTSCq5nL1LoYtL7XAwS"
+      "artist": "Magdalena Bay",
+      "album": "Imaginal Disk",
+      "duration_ms": 209800,
+      "isrc": "USQE92400105",
+      "uri": "spotify:track:0NWgLrKVXvg461x0PXq5AC",
+      "spotify_url": "https://open.spotify.com/track/0NWgLrKVXvg461x0PXq5AC"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Gimme More",
+      "artists": [
+        "Britney Spears"
+      ],
+      "artist": "Britney Spears",
+      "album": "Blackout",
+      "duration_ms": 251244,
+      "isrc": "USJI10700609",
+      "uri": "spotify:track:6ic8OlLUNEATToEFU3xmaH",
+      "spotify_url": "https://open.spotify.com/track/6ic8OlLUNEATToEFU3xmaH"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Dissolved Girl",
+      "artists": [
+        "Massive Attack",
+        "Sarah Jay Hawley"
+      ],
+      "artist": "Massive Attack, Sarah Jay Hawley",
+      "album": "Mezzanine",
+      "duration_ms": 366893,
+      "isrc": "GBAAA9800345",
+      "uri": "spotify:track:0oeEqyEAavgPfFxDYvjAP6",
+      "spotify_url": "https://open.spotify.com/track/0oeEqyEAavgPfFxDYvjAP6"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Cosmic Girl",
+      "artists": [
+        "Jamiroquai"
+      ],
+      "artist": "Jamiroquai",
+      "album": "Center Stage Music From The Motion Picture",
+      "duration_ms": 242973,
+      "isrc": "GBBBL9600106",
+      "uri": "spotify:track:2fiRJjWb9uk21Gva6oHpKs",
+      "spotify_url": "https://open.spotify.com/track/2fiRJjWb9uk21Gva6oHpKs"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Levitate",
+      "artists": [
+        "Twenty One Pilots"
+      ],
+      "artist": "Twenty One Pilots",
+      "album": "Trench",
+      "duration_ms": 145946,
+      "isrc": "USAT21804361",
+      "uri": "spotify:track:2uBhGx3m5iJrtsql8Qk00j",
+      "spotify_url": "https://open.spotify.com/track/2uBhGx3m5iJrtsql8Qk00j"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "It's You - underscores' \"It’s U\" Remix",
+      "artists": [
+        "Ninajirachi",
+        "daine",
+        "underscores"
+      ],
+      "artist": "Ninajirachi, daine, underscores",
+      "album": "It's You (underscores' \"It’s U\" Remix)",
+      "duration_ms": 211500,
+      "isrc": "QM4TX2610286",
+      "uri": "spotify:track:3YQoG8Ey0eYsLS9yAmeHK1",
+      "spotify_url": "https://open.spotify.com/track/3YQoG8Ey0eYsLS9yAmeHK1"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Age Of Capricorn",
+      "artists": [
+        "Boards of Canada"
+      ],
+      "artist": "Boards of Canada",
+      "album": "Inferno",
+      "duration_ms": 232550,
+      "isrc": "GBBPW2602544",
+      "uri": "spotify:track:6iQ2DAJ3fmtDzByJQAqAki",
+      "spotify_url": "https://open.spotify.com/track/6iQ2DAJ3fmtDzByJQAqAki"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Jóga",
+      "artists": [
+        "Björk"
+      ],
+      "artist": "Björk",
+      "album": "Homogenic",
+      "duration_ms": 305360,
+      "isrc": "GBBTF9700093",
+      "uri": "spotify:track:3nschTSboTkjPwgdbrRLyf",
+      "spotify_url": "https://open.spotify.com/track/3nschTSboTkjPwgdbrRLyf"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Chris",
+      "artists": [
+        "C418"
+      ],
+      "artist": "C418",
+      "album": "Minecraft - Volume Alpha",
+      "duration_ms": 87750,
+      "isrc": "TCAAW1157084",
+      "uri": "spotify:track:6DWDh2228j0yXcDQBQtq2t",
+      "spotify_url": "https://open.spotify.com/track/6DWDh2228j0yXcDQBQtq2t"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "True Blue Interlude",
+      "artists": [
+        "Magdalena Bay"
+      ],
+      "artist": "Magdalena Bay",
+      "album": "Imaginal Disk",
+      "duration_ms": 109226,
+      "isrc": "USQE92400096",
+      "uri": "spotify:track:5Kmj3f9qSVmQMcAqmooE6r",
+      "spotify_url": "https://open.spotify.com/track/5Kmj3f9qSVmQMcAqmooE6r"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "In The Waiting Line",
+      "artists": [
+        "Zero 7",
+        "Sophie Barker"
+      ],
+      "artist": "Zero 7, Sophie Barker",
+      "album": "Simple Things",
+      "duration_ms": 272240,
+      "isrc": "GBCHV0150168",
+      "uri": "spotify:track:6EOJjwcPgGWe98IDyCsBmY",
+      "spotify_url": "https://open.spotify.com/track/6EOJjwcPgGWe98IDyCsBmY"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "'Cause I'm A Man",
+      "artists": [
+        "Tame Impala"
+      ],
+      "artist": "Tame Impala",
+      "album": "Currents",
+      "duration_ms": 241986,
+      "isrc": "AUUM71500298",
+      "uri": "spotify:track:2O99aywAVBhaPrsiJ6zbSS",
+      "spotify_url": "https://open.spotify.com/track/2O99aywAVBhaPrsiJ6zbSS"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Fire for You",
+      "artists": [
+        "Cannons"
+      ],
+      "artist": "Cannons",
+      "album": "Shadows",
+      "duration_ms": 231825,
+      "isrc": "USSM12004811",
+      "uri": "spotify:track:4o0LyB69tylqDG6eTGhmig",
+      "spotify_url": "https://open.spotify.com/track/4o0LyB69tylqDG6eTGhmig"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
       "title": "Somebody That I Used To Know (feat. Kimbra) [Tiësto Remix]",
       "artists": [
         "Tiësto",
@@ -378,31 +303,374 @@
       "spotify_url": "https://open.spotify.com/track/4lvvwXG8GHhTPror8gUwIC"
     },
     {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "In Bloom",
-      "artists": [
-        "Nirvana"
-      ],
-      "artist": "Nirvana",
-      "album": "Nevermind (Remastered)",
-      "duration_ms": 255080,
-      "isrc": "USGF19942502",
-      "uri": "spotify:track:2mvffzYUJ9Ld9xhsF5DUjU",
-      "spotify_url": "https://open.spotify.com/track/2mvffzYUJ9Ld9xhsF5DUjU"
-    },
-    {
-      "added_at": "2026-10-20T22:46:45Z",
-      "title": "Homecoming",
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "All Falls Down",
       "artists": [
         "Kanye West",
-        "Chris Martin"
+        "Syleena Johnson"
       ],
-      "artist": "Kanye West, Chris Martin",
+      "artist": "Kanye West, Syleena Johnson",
+      "album": "The College Dropout",
+      "duration_ms": 223506,
+      "isrc": "USDJ20301703",
+      "uri": "spotify:track:5SkRLpaGtvYPhw02vZhQQ9",
+      "spotify_url": "https://open.spotify.com/track/5SkRLpaGtvYPhw02vZhQQ9"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Holiday",
+      "artists": [
+        "Green Day"
+      ],
+      "artist": "Green Day",
+      "album": "Holiday",
+      "duration_ms": 233026,
+      "isrc": "USRE10500451",
+      "uri": "spotify:track:5vfjUAhefN7IjHbTvVCT4Z",
+      "spotify_url": "https://open.spotify.com/track/5vfjUAhefN7IjHbTvVCT4Z"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]",
+      "artists": [
+        "Daft Punk",
+        "Pharrell Williams",
+        "Nile Rodgers"
+      ],
+      "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
+      "album": "Get Lucky (Radio Edit) [feat. Pharrell Williams and Nile Rodgers]",
+      "duration_ms": 247632,
+      "isrc": "USQX91300809",
+      "uri": "spotify:track:2Foc5Q5nqNiosCNqttzHof",
+      "spotify_url": "https://open.spotify.com/track/2Foc5Q5nqNiosCNqttzHof"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Cherish the Day",
+      "artists": [
+        "Sade"
+      ],
+      "artist": "Sade",
+      "album": "Love Deluxe",
+      "duration_ms": 332133,
+      "isrc": "GBBBM9202023",
+      "uri": "spotify:track:22QiTJqDn1BIRSh4mkNJ5w",
+      "spotify_url": "https://open.spotify.com/track/22QiTJqDn1BIRSh4mkNJ5w"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "HUMBLE.",
+      "artists": [
+        "Kendrick Lamar"
+      ],
+      "artist": "Kendrick Lamar",
+      "album": "DAMN.",
+      "duration_ms": 177000,
+      "isrc": "USUM71703085",
+      "uri": "spotify:track:7KXjTSCq5nL1LoYtL7XAwS",
+      "spotify_url": "https://open.spotify.com/track/7KXjTSCq5nL1LoYtL7XAwS"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Last Nite",
+      "artists": [
+        "The Strokes"
+      ],
+      "artist": "The Strokes",
+      "album": "Is This It",
+      "duration_ms": 193506,
+      "isrc": "USRC10100765",
+      "uri": "spotify:track:7kzKAuUzOITUauHAhoMoxA",
+      "spotify_url": "https://open.spotify.com/track/7kzKAuUzOITUauHAhoMoxA"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Show Me Love",
+      "artists": [
+        "Robin S"
+      ],
+      "artist": "Robin S",
+      "album": "Show Me Love",
+      "duration_ms": 252106,
+      "isrc": "USAT29300075",
+      "uri": "spotify:track:4t0UsYzmmmZRMTWn77jiGF",
+      "spotify_url": "https://open.spotify.com/track/4t0UsYzmmmZRMTWn77jiGF"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Figure.09",
+      "artists": [
+        "Linkin Park"
+      ],
+      "artist": "Linkin Park",
+      "album": "Meteora (Bonus Edition)",
+      "duration_ms": 197506,
+      "isrc": "USWB10300469",
+      "uri": "spotify:track:0rPTPahzhGx9LSzI8XX5OM",
+      "spotify_url": "https://open.spotify.com/track/0rPTPahzhGx9LSzI8XX5OM"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Locked out of Heaven",
+      "artists": [
+        "Bruno Mars"
+      ],
+      "artist": "Bruno Mars",
+      "album": "Unorthodox Jukebox",
+      "duration_ms": 233478,
+      "isrc": "USAT21203287",
+      "uri": "spotify:track:3w3y8KPTfNeOKPiqUTakBh",
+      "spotify_url": "https://open.spotify.com/track/3w3y8KPTfNeOKPiqUTakBh"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "I Love You",
+      "artists": [
+        "Fontaines D.C."
+      ],
+      "artist": "Fontaines D.C.",
+      "album": "Skinty Fia",
+      "duration_ms": 305800,
+      "isrc": "USBQU2100093",
+      "uri": "spotify:track:5XhMgAWzou6EjDmQtoyoZE",
+      "spotify_url": "https://open.spotify.com/track/5XhMgAWzou6EjDmQtoyoZE"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Hide and Seek",
+      "artists": [
+        "Imogen Heap"
+      ],
+      "artist": "Imogen Heap",
+      "album": "Speak for Yourself (Deluxe Version)",
+      "duration_ms": 268488,
+      "isrc": "GBJPX0500005",
+      "uri": "spotify:track:2tej1KSqNuxwywIpY1rDRc",
+      "spotify_url": "https://open.spotify.com/track/2tej1KSqNuxwywIpY1rDRc"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "GONE, GONE / THANK YOU",
+      "artists": [
+        "Tyler, The Creator"
+      ],
+      "artist": "Tyler, The Creator",
+      "album": "IGOR",
+      "duration_ms": 375386,
+      "isrc": "USQX91901118",
+      "uri": "spotify:track:1hz7SRTGUNAtIQ46qiNv2p",
+      "spotify_url": "https://open.spotify.com/track/1hz7SRTGUNAtIQ46qiNv2p"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "oh yeah?",
+      "artists": [
+        "Steve Lacy"
+      ],
+      "artist": "Steve Lacy",
+      "album": "Oh yeah?",
+      "duration_ms": 170584,
+      "isrc": "USRC12601059",
+      "uri": "spotify:track:22NHkFYbgxB2Zirj29Gbp8",
+      "spotify_url": "https://open.spotify.com/track/22NHkFYbgxB2Zirj29Gbp8"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "On My Knees",
+      "artists": [
+        "RÜFÜS DU SOL"
+      ],
+      "artist": "RÜFÜS DU SOL",
+      "album": "On My Knees",
+      "duration_ms": 261001,
+      "isrc": "USRE12100620",
+      "uri": "spotify:track:7ABUiQBM8cjktnp6QLTTaT",
+      "spotify_url": "https://open.spotify.com/track/7ABUiQBM8cjktnp6QLTTaT"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Faded",
+      "artists": [
+        "Alan Walker"
+      ],
+      "artist": "Alan Walker",
+      "album": "Faded",
+      "duration_ms": 212626,
+      "isrc": "NOG841549010",
+      "uri": "spotify:track:7gHs73wELdeycvS48JfIos",
+      "spotify_url": "https://open.spotify.com/track/7gHs73wELdeycvS48JfIos"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Kids with Guns",
+      "artists": [
+        "Gorillaz",
+        "Neneh Cherry"
+      ],
+      "artist": "Gorillaz, Neneh Cherry",
+      "album": "Demon Days",
+      "duration_ms": 225773,
+      "isrc": "GBAYE0500170",
+      "uri": "spotify:track:0eEgMbSzOHmkOeVuNC3E0k",
+      "spotify_url": "https://open.spotify.com/track/0eEgMbSzOHmkOeVuNC3E0k"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Move Your Feet",
+      "artists": [
+        "Junior Senior"
+      ],
+      "artist": "Junior Senior",
+      "album": "D-D-Don't Don't Stop The Beat",
+      "duration_ms": 181826,
+      "isrc": "DKMFA0300203",
+      "uri": "spotify:track:4DX82Vc8qAH4jJPvKxvwg6",
+      "spotify_url": "https://open.spotify.com/track/4DX82Vc8qAH4jJPvKxvwg6"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Flashing Lights",
+      "artists": [
+        "Kanye West",
+        "Dwele"
+      ],
+      "artist": "Kanye West, Dwele",
       "album": "Graduation",
-      "duration_ms": 203493,
-      "isrc": "USUM70749093",
-      "uri": "spotify:track:4iz9lGMjU1lXS51oPmUmTe",
-      "spotify_url": "https://open.spotify.com/track/4iz9lGMjU1lXS51oPmUmTe"
+      "duration_ms": 237506,
+      "isrc": "USUM70749095",
+      "uri": "spotify:track:5TRPicyLGbAF2LGBFbHGvO",
+      "spotify_url": "https://open.spotify.com/track/5TRPicyLGbAF2LGBFbHGvO"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "My Iron Lung",
+      "artists": [
+        "Radiohead"
+      ],
+      "artist": "Radiohead",
+      "album": "The Bends",
+      "duration_ms": 276426,
+      "isrc": "GBAYE9400065",
+      "uri": "spotify:track:0jyikFM0Umv0KlnrOEKtTG",
+      "spotify_url": "https://open.spotify.com/track/0jyikFM0Umv0KlnrOEKtTG"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Born Slippy (Nuxx)",
+      "artists": [
+        "Underworld"
+      ],
+      "artist": "Underworld",
+      "album": "1992 - 2012",
+      "duration_ms": 456480,
+      "isrc": "UK7EF9500001",
+      "uri": "spotify:track:7xQYVjs4wZNdCwO0EeAWMC",
+      "spotify_url": "https://open.spotify.com/track/7xQYVjs4wZNdCwO0EeAWMC"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Sign of the Times",
+      "artists": [
+        "Harry Styles"
+      ],
+      "artist": "Harry Styles",
+      "album": "Harry Styles",
+      "duration_ms": 340706,
+      "isrc": "USSM11703595",
+      "uri": "spotify:track:5Ohxk2dO5COHF1krpoPigN",
+      "spotify_url": "https://open.spotify.com/track/5Ohxk2dO5COHF1krpoPigN"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Neon Gravestones",
+      "artists": [
+        "Twenty One Pilots"
+      ],
+      "artist": "Twenty One Pilots",
+      "album": "Trench",
+      "duration_ms": 240266,
+      "isrc": "USAT21810689",
+      "uri": "spotify:track:0sXvjZV7p4uvyPN4uQo3FH",
+      "spotify_url": "https://open.spotify.com/track/0sXvjZV7p4uvyPN4uQo3FH"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Rebel Yell",
+      "artists": [
+        "Billy Idol"
+      ],
+      "artist": "Billy Idol",
+      "album": "Rebel Yell",
+      "duration_ms": 288533,
+      "isrc": "USCH38400024",
+      "uri": "spotify:track:4TIJ7zSBNejpoIPaWpWRKc",
+      "spotify_url": "https://open.spotify.com/track/4TIJ7zSBNejpoIPaWpWRKc"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Closer",
+      "artists": [
+        "Nine Inch Nails"
+      ],
+      "artist": "Nine Inch Nails",
+      "album": "The Downward Spiral (Deluxe Edition)",
+      "duration_ms": 373306,
+      "isrc": "USIR19400529",
+      "uri": "spotify:track:5mc6EyF1OIEOhAkD0Gg9Lc",
+      "spotify_url": "https://open.spotify.com/track/5mc6EyF1OIEOhAkD0Gg9Lc"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "Feel Good Inc.",
+      "artists": [
+        "Gorillaz",
+        "De La Soul"
+      ],
+      "artist": "Gorillaz, De La Soul",
+      "album": "Demon Days",
+      "duration_ms": 222640,
+      "isrc": "GBAYE0500172",
+      "uri": "spotify:track:0d28khcov6AiegSCpG5TuT",
+      "spotify_url": "https://open.spotify.com/track/0d28khcov6AiegSCpG5TuT"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "London Song",
+      "artists": [
+        "Ninajirachi"
+      ],
+      "artist": "Ninajirachi",
+      "album": "I Love My Computer",
+      "duration_ms": 195049,
+      "isrc": "QMBZ92546066",
+      "uri": "spotify:track:42a9PusvgFnyH0WgdCn6PV",
+      "spotify_url": "https://open.spotify.com/track/42a9PusvgFnyH0WgdCn6PV"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "One Last Breath",
+      "artists": [
+        "Creed"
+      ],
+      "artist": "Creed",
+      "album": "Weathered",
+      "duration_ms": 238240,
+      "isrc": "USWU30107505",
+      "uri": "spotify:track:42T2QQv3xgBlpQxaSP7lnK",
+      "spotify_url": "https://open.spotify.com/track/42T2QQv3xgBlpQxaSP7lnK"
+    },
+    {
+      "added_at": "2026-11-22T16:53:20Z",
+      "title": "S&M",
+      "artists": [
+        "Rihanna"
+      ],
+      "artist": "Rihanna",
+      "album": "Loud",
+      "duration_ms": 243533,
+      "isrc": "USUM71026591",
+      "uri": "spotify:track:0C4ejWmOTMv8vuYj85mf8m",
+      "spotify_url": "https://open.spotify.com/track/0C4ejWmOTMv8vuYj85mf8m"
     }
   ]
 }
