@@ -140,8 +140,17 @@ def track_key_variants(artists: list[str] | str, title: str) -> set[str]:
     }
 
 
-def track_played(artists: list[str] | str, title: str, scrobbled: set[str]) -> bool:
-    """True when any variant of this track is in the scrobbled key set."""
+def track_played(
+    artists: list[str] | str,
+    title: str,
+    scrobbled: set[str],
+    uri: str | None = None,
+    scrobbled_uris: set[str] | None = None,
+) -> bool:
+    """True when this track matches either a played Spotify URI or any
+    variant key in the scrobbled set."""
+    if uri and scrobbled_uris and uri in scrobbled_uris:
+        return True
     return bool(track_key_variants(artists, title) & scrobbled)
 
 
@@ -154,6 +163,8 @@ RETRYABLE_STATUS_CODES = frozenset({408, 429, 500, 502, 503, 504})
 MAX_HTTP_RETRIES = 5
 MAX_HTTP_RETRY_WAIT = 30  # seconds per backoff step — keeps CI jobs bounded
 
+DEFAULT_USER_AGENT = "SpotifySmartSync/1.0 (+https://github.com/ik0zy/spotify-smart-sync)"
+
 
 def _backoff_wait(attempt: int, headers=None, default: int | None = None) -> int:
     """Exponential backoff with jitter, honouring Retry-After when present.
@@ -165,7 +176,11 @@ def _backoff_wait(attempt: int, headers=None, default: int | None = None) -> int
     base = min(2**attempt + random.uniform(0, 1), MAX_HTTP_RETRY_WAIT)
     if headers:
         try:
-            raw = headers.get("Retry-After") if hasattr(headers, "get") else None
+            raw = (
+                (headers.get("Retry-After") or headers.get("X-RateLimit-Reset-In"))
+                if hasattr(headers, "get")
+                else None
+            )
         except Exception:
             raw = None
         if raw is not None:
@@ -185,6 +200,7 @@ def requests_retry(
     timeout: int = 30,
     max_retries: int = MAX_HTTP_RETRIES,
     expect_json: bool = False,
+    headers: dict | None = None,
 ) -> requests.Response:
     """Execute an HTTP request with automatic retries on timeouts,
     connection errors, rate limits (429), and 5xx server errors.
@@ -195,12 +211,15 @@ def requests_retry(
     retried instead of crashing the caller on ``resp.json()``.
     """
     resp = None
+    req_headers = {"User-Agent": DEFAULT_USER_AGENT}
+    if headers:
+        req_headers.update(headers)
     for attempt in range(1, max_retries + 1):
         try:
             if method.upper() == "POST":
-                resp = requests.post(url, data=data, timeout=timeout)
+                resp = requests.post(url, data=data, timeout=timeout, headers=req_headers)
             else:
-                resp = requests.get(url, params=params, timeout=timeout)
+                resp = requests.get(url, params=params, timeout=timeout, headers=req_headers)
 
             if resp.status_code in RETRYABLE_STATUS_CODES:
                 if attempt >= max_retries:
@@ -212,6 +231,12 @@ def requests_retry(
                 )
                 time.sleep(wait)
                 continue
+
+            if 400 <= resp.status_code < 500 and resp.status_code not in RETRYABLE_STATUS_CODES:
+                body = (resp.text or "").strip()
+                if len(body) > 500:
+                    body = body[:500] + "…"
+                print(f"[Network] HTTP {resp.status_code} from {url}: {body or '(empty body)'}")
 
             resp.raise_for_status()
 
@@ -252,6 +277,121 @@ def requests_retry(
             )
             time.sleep(wait)
     raise RuntimeError(f"HTTP request failed after {max_retries} attempts.")
+
+
+# ── ListenBrainz listens ─────────────────────────────────────────────────────
+
+LISTENBRAINZ_LISTENS_PER_PAGE = 1000
+LISTENBRAINZ_MAX_PAGES = 50
+
+
+def extract_spotify_uri(listen: dict) -> str | None:
+    """Return a ``spotify:track:<id>`` URI from a ListenBrainz listen, if any."""
+    add_info = ((listen.get("track_metadata") or {}).get("additional_info")) or {}
+    for cand in (add_info.get("spotify_id"), add_info.get("origin_url")):
+        if not isinstance(cand, str):
+            continue
+        if "spotify:track:" in cand:
+            track_id = cand.split("spotify:track:")[-1].split("?")[0].strip()
+            if track_id:
+                return f"spotify:track:{track_id}"
+        if "open.spotify.com/track/" in cand:
+            track_id = cand.split("/track/")[-1].split("?")[0].split("/")[0].strip()
+            if track_id:
+                return f"spotify:track:{track_id}"
+    return None
+
+
+def fetch_listenbrainz_listens(
+    username: str,
+    since_ts: int,
+    max_pages: int = LISTENBRAINZ_MAX_PAGES,
+    per_page: int = LISTENBRAINZ_LISTENS_PER_PAGE,
+) -> tuple[set[str], set[str], int]:
+    """Fetch listens since *since_ts* (unix seconds) from ListenBrainz.
+
+    Returns ``(track_key_variants, spotify_uris, listen_count)``.  Walks
+    forward with ``min_ts`` (never combined with ``max_ts``).
+    """
+    url = f"https://api.listenbrainz.org/1/user/{username}/listens"
+    headers = None
+    token = os.environ.get("LISTENBRAINZ_TOKEN")
+    if token:
+        headers = {"Authorization": f"Token {token}"}
+
+    scrobbled_keys: set[str] = set()
+    scrobbled_uris: set[str] = set()
+    listen_count = 0
+    cursor_min_ts = max(0, int(since_ts) - 1)
+
+    for page in range(1, max_pages + 1):
+        try:
+            resp = requests_retry(
+                url,
+                params={"count": per_page, "min_ts": cursor_min_ts},
+                headers=headers,
+                timeout=45,
+                expect_json=True,
+            )
+        except requests.exceptions.HTTPError as exc:
+            if getattr(getattr(exc, "response", None), "status_code", None) == 404:
+                raise RuntimeError(
+                    f"[ListenBrainz] User '{username}' was not found (404). "
+                    "Check LISTENBRAINZ_USERNAME, including capitalization."
+                ) from exc
+            raise
+
+        listens = (resp.json().get("payload") or {}).get("listens") or []
+        if not listens:
+            break
+
+        max_batch_ts = cursor_min_ts
+        for listen in listens:
+            ts = listen.get("listened_at")
+            if isinstance(ts, (int, float)):
+                if int(ts) > max_batch_ts:
+                    max_batch_ts = int(ts)
+                if int(ts) < since_ts:
+                    continue
+            listen_count += 1
+            meta = listen.get("track_metadata") or {}
+            track_name = (meta.get("track_name") or "").strip()
+            artist_name = (meta.get("artist_name") or "").strip()
+            add_info = meta.get("additional_info") or {}
+            artist_names = [
+                a.strip()
+                for a in (add_info.get("artist_names") or [])
+                if isinstance(a, str) and a.strip()
+            ]
+            if track_name:
+                if artist_names:
+                    scrobbled_keys.update(track_key_variants(artist_names, track_name))
+                if artist_name:
+                    scrobbled_keys.update(track_key_variants(artist_name, track_name))
+            sp_uri = extract_spotify_uri(listen)
+            if sp_uri:
+                scrobbled_uris.add(sp_uri)
+
+        print(
+            f"[ListenBrainz] Page {page} — {listen_count} listen(s), "
+            f"{len(scrobbled_keys)} track keys, {len(scrobbled_uris)} Spotify URIs so far."
+        )
+
+        if len(listens) < per_page or max_batch_ts <= cursor_min_ts:
+            break
+        cursor_min_ts = max_batch_ts
+
+        if resp.headers.get("X-RateLimit-Remaining") == "0":
+            reset_in = _retry_after_seconds(resp.headers, 1)
+            time.sleep(min(max(1, reset_in), 15))
+        else:
+            time.sleep(0.25)
+
+    print(
+        f"[ListenBrainz] Fetched {listen_count} listen(s) "
+        f"({len(scrobbled_keys)} track keys, {len(scrobbled_uris)} Spotify URIs)."
+    )
+    return scrobbled_keys, scrobbled_uris, listen_count
 
 
 # ── Spotify auth & rate limits ───────────────────────────────────────────────
@@ -296,7 +436,11 @@ def _retry_after_seconds(headers: dict | None, default: int) -> int:
     forms and falling back to *default* when unparseable."""
     if not headers:
         return default
-    raw = headers.get("Retry-After") if hasattr(headers, "get") else None
+    raw = None
+    if hasattr(headers, "get"):
+        raw = headers.get("Retry-After")
+        if raw is None:
+            raw = headers.get("X-RateLimit-Reset-In")
     if raw is None:
         return default
     try:

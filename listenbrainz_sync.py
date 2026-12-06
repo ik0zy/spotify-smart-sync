@@ -17,13 +17,13 @@ from datetime import datetime, timedelta, timezone
 import requests
 
 from common import (
+    fetch_listenbrainz_listens,
     get_spotify_client,
     load_state,
     local_timestamp,
     requests_retry,
     save_state,
     spotify_retry,
-    track_key_variants,
     track_played,
 )
 
@@ -58,85 +58,20 @@ def clean_track_metadata(artist: str, title: str) -> tuple[str, str]:
     return artist_clean or artist, title_clean or title
 
 
-# ── Last.fm scrobble fetching ────────────────────────────────────────────────
+# ── ListenBrainz listen fetching ─────────────────────────────────────────────
 
-def fetch_scrobbles_since(since_iso: str) -> set[str]:
-    """Return 'artist - title' keys scrobbled since *since_iso*.
-
-    Every spelling variant of each scrobble is indexed so that a track
-    described as 'A feat. B' on Last.fm still matches the Spotify
-    artist list ['A', 'B'].
-    """
-
-    api_key = os.environ["LASTFM_API_KEY"]
-    username = os.environ["LASTFM_USERNAME"]
-
+def fetch_scrobbles_since(
+    since_iso: str,
+    username: str | None = None,
+) -> tuple[set[str], set[str], int]:
+    """Return (track_key_variants, spotify_uris, listen_count) listened to
+    on ListenBrainz since *since_iso*."""
+    lb_user = username or os.environ.get("LISTENBRAINZ_USERNAME", "ikOzy")
     cutoff = datetime.fromisoformat(since_iso)
+    if cutoff.tzinfo is None:
+        cutoff = cutoff.replace(tzinfo=timezone.utc)
     cutoff_ts = int(cutoff.timestamp())
-
-    API_URL = "https://ws.audioscrobbler.com/2.0/"
-    PER_PAGE = 200
-    MAX_RETRY_WAIT = 60
-    MAX_RETRIES = 3
-
-    scrobbled: set[str] = set()
-    page = 1
-    retries = 0
-
-    while True:
-        params = {
-            "method": "user.getrecenttracks",
-            "user": username,
-            "api_key": api_key,
-            "format": "json",
-            "limit": PER_PAGE,
-            "from": cutoff_ts,
-            "page": page,
-            "extended": 0,
-        }
-
-        resp = requests_retry(API_URL, params=params, timeout=30)
-
-        if resp.status_code == 429:
-            retry_after = int(resp.headers.get("Retry-After", MAX_RETRY_WAIT))
-            retries += 1
-            if retry_after > MAX_RETRY_WAIT or retries > MAX_RETRIES:
-                raise RuntimeError(
-                    f"[Last.fm] Rate-limited (attempt {retries}, wait {retry_after}s) — aborting."
-                )
-            print(f"[Last.fm] Rate-limited, waiting {retry_after}s (attempt {retries}/{MAX_RETRIES}) …")
-            time.sleep(retry_after)
-            continue
-
-        resp.raise_for_status()
-        retries = 0
-        data = resp.json()
-
-        recent = data.get("recenttracks", {})
-        tracks = recent.get("track", [])
-
-        if not tracks:
-            break
-
-        for track in tracks:
-            if "@attr" in track and track["@attr"].get("nowplaying") == "true":
-                continue
-            artist = track.get("artist", {}).get("#text", "")
-            title = track.get("name", "")
-            if artist and title:
-                scrobbled.update(track_key_variants(artist, title))
-
-        attrs = recent.get("@attr", {})
-        total_pages = int(attrs.get("totalPages", 1))
-        print(f"[Last.fm] Page {page}/{total_pages} — {len(scrobbled)} track keys so far.")
-
-        if page >= total_pages:
-            break
-        page += 1
-        time.sleep(0.25)
-
-    print(f"[Last.fm] Fetched {len(scrobbled)} track keys since playlist start.")
-    return scrobbled
+    return fetch_listenbrainz_listens(lb_user, cutoff_ts)
 
 
 # ── ListenBrainz API ─────────────────────────────────────────────────────────
@@ -312,7 +247,7 @@ def sync_feed(sp, username: str, keyword: str, playlist_id: str, state_file: str
     """Sync one ListenBrainz feed (exploration or jams) to its Spotify target.
 
     New MBID → resolve all tracks and full-sync. Same MBID → remove tracks
-    scrobbled on Last.fm, using the same variant-tolerant matching as
+    listened to on ListenBrainz, using the same variant-tolerant matching as
     Weekly Exploration.
 
     *scrobble_days*: when None (default, used by Weekly Exploration), only
@@ -390,13 +325,23 @@ def sync_feed(sp, username: str, keyword: str, playlist_id: str, state_file: str
             print(f"[{label}] Using {scrobble_days}-day scrobble window (since {since_iso}) …")
         else:
             since_iso = playlist_start
-        scrobbled = fetch_scrobbles_since(since_iso)
+        scrobbled_keys, scrobbled_uris, _ = fetch_scrobbles_since(since_iso, username=username)
 
-        # Find which current tracks have been scrobbled, in any spelling.
+        # Find which current tracks have been listened to: exact Spotify URI
+        # first, then artist/title in any spelling.
         to_remove: list[str] = []
         for uri in current_uris:
             entry = next((e for e in track_cache if e.get("uri") == uri), None)
-            if entry and track_played(_cached_artists(entry), entry.get("title", ""), scrobbled):
+            if uri in scrobbled_uris or (
+                entry
+                and track_played(
+                    _cached_artists(entry),
+                    entry.get("title", ""),
+                    scrobbled_keys,
+                    uri=uri,
+                    scrobbled_uris=scrobbled_uris,
+                )
+            ):
                 to_remove.append(uri)
 
         if not to_remove:

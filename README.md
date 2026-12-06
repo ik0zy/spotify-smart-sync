@@ -1,6 +1,6 @@
 # Spotify Smart Sync
 
-Automated Spotify playlist management powered by **Last.fm** scrobble data and **ListenBrainz** recommendations, plus automated weekly library backups. Runs entirely on **GitHub Actions** — no server required.
+Automated Spotify playlist management powered by your **ListenBrainz** listening history and recommendations, plus automated weekly library backups. Runs entirely on **GitHub Actions** — no server required.
 
 ## What It Does
 
@@ -9,7 +9,7 @@ Automated Spotify playlist management powered by **Last.fm** scrobble data and *
 Automatically maintains a Spotify playlist of your **Liked Songs that you haven't listened to** in the last 30 days.
 
 **How it works:**
-- **Hourly**: Fetches your recent Last.fm scrobbles, compares against cached Liked Songs, and removes/adds tracks via lightweight diff sync (~3 API calls)
+- **Hourly**: Fetches your recent ListenBrainz listens (matched by artist/title and Spotify track ID), compares against cached Liked Songs, and removes/adds tracks via lightweight diff sync (~3 API calls)
 - **Daily** (first run after midnight in your timezone): Re-fetches all Liked Songs from Spotify, performs a full playlist rebuild to restore your Liked Songs order
 - **Dynamic Description**: Auto-updates the playlist description with live stats and timestamp (e.g. `2,175 neglected tracks (78.8% of 2,759 Liked Songs) · 667 scrobbled in last 30d · Last synced: 14 Aug 2026, 09:45 AM (UTC+6)`)
 - Tracks return to the playlist automatically when they haven't been scrobbled for 30 days
@@ -20,7 +20,7 @@ Syncs your **ListenBrainz Weekly Exploration** and **Weekly Jams** playlists to 
 
 **How it works (same logic per feed):**
 - **New Week** (new MBID detected): Resolves all tracks on Spotify and populates the playlist
-- **Hourly** (rest of the week): Checks Last.fm scrobbles and removes any tracks you've already played — Weekly Exploration uses plays since the playlist dropped, Weekly Jams uses the last `WEEKJAM_SCROBBLE_DAYS` days (default 30)
+- **Hourly** (rest of the week): Checks your ListenBrainz listens and removes any tracks you've already played — Weekly Exploration uses plays since the playlist dropped, Weekly Jams uses the last `WEEKJAM_SCROBBLE_DAYS` days (default 30)
 - **Dynamic Description**: Shows remaining tracks and queue progress (e.g. `ListenBrainz: Weekly Exploration · 11/50 tracks remaining (39 played) · Last synced: 14 Aug 2026, 09:45 AM (UTC+6)`)
 - Next playlist drop: wipes and starts fresh with new recommendations
 - Each feed has its own Spotify target + state file (`.listenbrainz_state`, `.weekjam_state`); one feed failing never blocks the other
@@ -37,8 +37,8 @@ Exports a full snapshot of your music library every Sunday into the `backups/` d
 
 ```
 ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
-│  Last.fm API │     │ ListenBrainz │     │ Spotify API  │
-│  (scrobbles) │     │  (playlists) │     │  (playlists) │
+│ ListenBrainz │     │ ListenBrainz │     │ Spotify API  │
+│   (listens)  │     │  (playlists) │     │  (playlists) │
 └──────┬───────┘     └──────┬───────┘     └──────┬───────┘
        │                    │                    │
        └────────┬───────────┘                    │
@@ -59,7 +59,6 @@ Exports a full snapshot of your music library every Sunday into the `backups/` d
 ### Prerequisites
 
 - A [Spotify Developer App](https://developer.spotify.com/dashboard) with a refresh token
-- A [Last.fm API account](https://www.last.fm/api/account/create)
 - A [ListenBrainz account](https://listenbrainz.org/) with scrobbling enabled
 - Target Spotify playlists created manually
 
@@ -82,9 +81,6 @@ Go to **Settings → Secrets and variables → Actions** and add:
 | `SPOTIFY_PLAYLIST_ID` | Target playlist ID for neglected tracks |
 | `SPOTIFY_LISTENBRAINZ_PLAYLIST_ID` | Target playlist ID for Weekly Exploration |
 | `SPOTIFY_WEEKJAM_PLAYLIST_ID` | Target playlist ID for Weekly Jams (optional — feed is skipped if unset) |
-| `LASTFM_API_KEY` | From your Last.fm API account |
-| `LASTFM_API_SECRET` | From your Last.fm API account |
-| `LASTFM_USERNAME` | Your Last.fm username |
 
 ### 3. Configure Environment Variables
 
@@ -92,6 +88,7 @@ In `.github/workflows/playlist-sync.yml`:
 
 | Variable | Default | Description |
 |---|---|---|
+| `LISTENBRAINZ_USERNAME` | `ikOzy` | Your ListenBrainz username (source of listening history) |
 | `SYNC_TZ_OFFSET` | `6` | UTC offset for daily full-sync reset and timestamps (6 = UTC+6 Bangladesh) |
 
 In `.github/workflows/listenbrainz-sync.yml`:
@@ -168,8 +165,7 @@ export SPOTIFY_CLIENT_ID="..."
 export SPOTIFY_CLIENT_SECRET="..."
 export SPOTIFY_REFRESH_TOKEN="..."
 export SPOTIFY_PLAYLIST_ID="..."
-export LASTFM_API_KEY="..."
-export LASTFM_USERNAME="..."
+export LISTENBRAINZ_USERNAME="..."
 
 # Run manually
 python playlist_sync.py

@@ -1,6 +1,7 @@
 """
 playlist_sync.py
-Syncs neglected Spotify tracks (Liked Songs not scrobbled in the last 30 days)
+Syncs neglected Spotify tracks (Liked Songs not listened to in the last 30 days,
+as recorded by ListenBrainz)
 to a target Spotify playlist.
 """
 
@@ -10,19 +11,18 @@ from datetime import datetime, timedelta, timezone
 
 from common import (
     compute_hash,
+    fetch_listenbrainz_listens,
     get_spotify_client,
     load_state,
     local_timestamp,
-    requests_retry,
     save_state,
     spotify_retry,
-    track_key_variants,
     track_played,
 )
 
 __all__ = [
     "compute_hash",
-    "fetch_lastfm_scrobbles",
+    "fetch_recent_listens",
     "fetch_liked_songs",
     "sync_playlist",
     "diff_sync_playlist",
@@ -31,97 +31,20 @@ __all__ = [
 ]
 
 
-# ── Last.fm ──────────────────────────────────────────────────────────────────
+# ── ListenBrainz listens ─────────────────────────────────────────────────────
 
-def fetch_lastfm_scrobbles(days: int = 30) -> set[str]:
-    """Return a set of 'artist - title' keys scrobbled in the last *days* days.
+def fetch_recent_listens(days: int = 30) -> tuple[set[str], set[str], int]:
+    """Return (track_key_variants, spotify_uris, listen_count) from ListenBrainz
+    for the last *days* days.
 
-    Every spelling variant of each scrobble is indexed, not just the
-    canonical key, so a track described as 'A feat. B' on Last.fm and
-    ['A', 'B'] on Spotify still matches.  See common.track_key_variants.
-
-    Uses the Last.fm REST API directly (instead of pylast) so we have full
-    control over pagination, rate-limit handling, and retry timeouts.
-    pylast's internal retry logic silently waits hours on 429s, which was
-    the root cause of 6-hour GitHub Actions timeouts.
+    Every spelling variant of each listen is indexed so a track described
+    as 'A feat. B' on ListenBrainz and ['A', 'B'] on Spotify still matches,
+    and the Spotify track URI attached to each listen is matched exactly.
     """
-
-    api_key = os.environ["LASTFM_API_KEY"]
-    username = os.environ["LASTFM_USERNAME"]
-
+    username = os.environ.get("LISTENBRAINZ_USERNAME", "ikOzy")
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
     cutoff_ts = int(cutoff.timestamp())
-
-    API_URL = "https://ws.audioscrobbler.com/2.0/"
-    PER_PAGE = 200  # Last.fm default; max is 1000 but smaller = gentler
-    MAX_RETRY_WAIT = 60  # seconds — fail fast rather than wait hours
-
-    scrobbled: set[str] = set()
-    page = 1
-
-    MAX_RETRIES = 3  # don't loop forever on repeated 429s
-    retries = 0
-
-    while True:
-        params = {
-            "method": "user.getrecenttracks",
-            "user": username,
-            "api_key": api_key,
-            "format": "json",
-            "limit": PER_PAGE,
-            "from": cutoff_ts,
-            "page": page,
-            "extended": 0,
-        }
-
-        resp = requests_retry(API_URL, params=params, timeout=30)
-
-        # Handle rate limiting with bounded retries
-        if resp.status_code == 429:
-            retry_after = int(resp.headers.get("Retry-After", MAX_RETRY_WAIT))
-            retries += 1
-            if retry_after > MAX_RETRY_WAIT or retries > MAX_RETRIES:
-                raise RuntimeError(
-                    f"[Last.fm] Rate-limited (attempt {retries}, wait {retry_after}s) "
-                    f"— aborting instead of blocking the CI job. Try again later."
-                )
-            print(f"[Last.fm] Rate-limited, waiting {retry_after}s (attempt {retries}/{MAX_RETRIES}) …")
-            time.sleep(retry_after)
-            continue  # retry the same page
-
-        resp.raise_for_status()
-        retries = 0  # reset on success
-        data = resp.json()
-
-        recent = data.get("recenttracks", {})
-        tracks = recent.get("track", [])
-
-        if not tracks:
-            break
-
-        for track in tracks:
-            # Skip the "now playing" marker (it has no date)
-            if "@attr" in track and track["@attr"].get("nowplaying") == "true":
-                continue
-            artist = track.get("artist", {}).get("#text", "")
-            title = track.get("name", "")
-            if artist and title:
-                scrobbled.update(track_key_variants(artist, title))
-
-        # Check pagination
-        attrs = recent.get("@attr", {})
-        total_pages = int(attrs.get("totalPages", 1))
-        print(f"[Last.fm] Page {page}/{total_pages} — {len(scrobbled)} track keys so far.")
-
-        if page >= total_pages:
-            break
-        page += 1
-
-        # Be gentle on the API — 0.25s between pages
-        time.sleep(0.25)
-
-    print(f"[Last.fm] Fetched {len(scrobbled)} track keys from the last {days} days.")
-    return scrobbled
+    return fetch_listenbrainz_listens(username, cutoff_ts)
 
 
 # ── Spotify helpers ──────────────────────────────────────────────────────────
@@ -210,7 +133,7 @@ def _liked_songs_to_cache(liked: list[dict]) -> list[dict]:
     Removed, local-only and otherwise unavailable tracks are skipped
     rather than raising — one bad track must not abort the whole daily
     rebuild.  The full artist list is kept so collaborations can be
-    matched against Last.fm.
+    matched against ListenBrainz listens.
     """
     cache = []
     skipped = 0
@@ -251,11 +174,21 @@ def _entry_artists(entry: dict) -> list[str]:
     return [single] if single else []
 
 
-def _filter_unplayed(liked_cache: list[dict], scrobbled: set[str]) -> list[str]:
-    """Return URIs of cached liked songs NOT in the scrobbled set."""
+def _filter_unplayed(
+    liked_cache: list[dict],
+    scrobbled: set[str],
+    scrobbled_uris: set[str] | None = None,
+) -> list[str]:
+    """Return URIs of cached liked songs NOT played recently."""
     unplayed: list[str] = []
     for entry in liked_cache:
-        if not track_played(_entry_artists(entry), entry.get("title", ""), scrobbled):
+        if not track_played(
+            _entry_artists(entry),
+            entry.get("title", ""),
+            scrobbled,
+            uri=entry.get("uri"),
+            scrobbled_uris=scrobbled_uris,
+        ):
             unplayed.append(entry["uri"])
     return unplayed
 
@@ -307,8 +240,8 @@ def main() -> None:
     # Perform a full rebuild once per calendar day (on the first run of the new day)
     should_full_sync = is_first_run or (current_date != last_full_sync_date)
 
-    # 2. Scrobbles from Last.fm (always needed — lightweight, ~1 API call)
-    scrobbled = fetch_lastfm_scrobbles(days=30)
+    # 2. Listens from ListenBrainz (always needed — lightweight, ~1 API call)
+    scrobbled_keys, scrobbled_uris, listen_count = fetch_recent_listens(days=30)
 
     # 3. Liked Songs — only fetch from Spotify on full sync (first run of the day).
     #    Hourly runs reuse the cached list (saves ~56 API calls).
@@ -322,7 +255,7 @@ def main() -> None:
         print(f"[Spotify] Using cached Liked Songs ({len(liked_cache)} tracks).")
 
     # 4. Filter: keep only tracks NOT scrobbled in the last 30 days
-    unplayed_uris = _filter_unplayed(liked_cache, scrobbled)
+    unplayed_uris = _filter_unplayed(liked_cache, scrobbled_keys, scrobbled_uris)
     print(f"[Sync] {len(unplayed_uris)} neglected tracks identified.")
 
     # 5. Decide whether to skip
@@ -342,7 +275,7 @@ def main() -> None:
                     "liked_songs_cache": liked_cache,
                 })
             update_playlist_description(
-                sp, playlist_id, len(unplayed_uris), len(liked_cache), len(scrobbled), tz_offset_hours
+                sp, playlist_id, len(unplayed_uris), len(liked_cache), listen_count, tz_offset_hours
             )
             return
 
@@ -374,7 +307,7 @@ def main() -> None:
         print("[Sync] Diff sync complete ✓")
 
     update_playlist_description(
-        sp, playlist_id, len(unplayed_uris), len(liked_cache), len(scrobbled), tz_offset_hours
+        sp, playlist_id, len(unplayed_uris), len(liked_cache), listen_count, tz_offset_hours
     )
 
 
