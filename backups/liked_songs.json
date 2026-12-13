@@ -1,5 +1,118 @@
 [
   {
+    "added_at": "2026-12-11T06:55:08Z",
+    "title": "My Only Vice (feat. The Weeknd)",
+    "artists": [
+      "Justice",
+      "The Weeknd",
+      "Grand Theft Auto VI"
+    ],
+    "artist": "Justice, The Weeknd, Grand Theft Auto VI",
+    "album": "Grand Theft Auto VI: Original Score",
+    "duration_ms": 299887,
+    "isrc": "FR6P12605040",
+    "uri": "spotify:track:2YzJU1k9F9TSXbN9wGzOTl",
+    "spotify_url": "https://open.spotify.com/track/2YzJU1k9F9TSXbN9wGzOTl"
+  },
+  {
+    "added_at": "2026-12-11T06:53:48Z",
+    "title": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+    "artists": [
+      "Justice",
+      "Tame Impala",
+      "SZA",
+      "Grand Theft Auto VI",
+      "King Gizzard & The Lizard Wizard"
+    ],
+    "artist": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
+    "album": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+    "duration_ms": 224877,
+    "isrc": "FR6P12602660",
+    "uri": "spotify:track:4HCOHRCSQelz2GPX8iTamO",
+    "spotify_url": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO"
+  },
+  {
+    "added_at": "2026-12-09T17:35:59Z",
+    "title": "Ur (feat. Aqualung)",
+    "artists": [
+      "Tiësto",
+      "Aqualung"
+    ],
+    "artist": "Tiësto, Aqualung",
+    "album": "Just Be",
+    "duration_ms": 356666,
+    "isrc": "NLE710480326",
+    "uri": "spotify:track:1A5kQSS5aOlAD2bTwV8FhU",
+    "spotify_url": "https://open.spotify.com/track/1A5kQSS5aOlAD2bTwV8FhU"
+  },
+  {
+    "added_at": "2026-12-08T11:16:09Z",
+    "title": "Low",
+    "artists": [
+      "Coldplay"
+    ],
+    "artist": "Coldplay",
+    "album": "X&Y",
+    "duration_ms": 332104,
+    "isrc": "GBAYE0500604",
+    "uri": "spotify:track:1BBtng1KOF0JuC6bSNgGmp",
+    "spotify_url": "https://open.spotify.com/track/1BBtng1KOF0JuC6bSNgGmp"
+  },
+  {
+    "added_at": "2026-12-08T11:14:05Z",
+    "title": "Precious",
+    "artists": [
+      "Depeche Mode"
+    ],
+    "artist": "Depeche Mode",
+    "album": "Playing the Angel (Deluxe)",
+    "duration_ms": 250160,
+    "isrc": "GBAJH0501450",
+    "uri": "spotify:track:1cBxAm8a0fENn2ix3Dfm3u",
+    "spotify_url": "https://open.spotify.com/track/1cBxAm8a0fENn2ix3Dfm3u"
+  },
+  {
+    "added_at": "2026-12-08T11:08:05Z",
+    "title": "Love Like a Sunset, Pt. I",
+    "artists": [
+      "Phoenix"
+    ],
+    "artist": "Phoenix",
+    "album": "Wolfgang Amadeus Phoenix",
+    "duration_ms": 338546,
+    "isrc": "FR31Q0900004",
+    "uri": "spotify:track:25wmDyqurSaUc7RB6SUIHT",
+    "spotify_url": "https://open.spotify.com/track/25wmDyqurSaUc7RB6SUIHT"
+  },
+  {
+    "added_at": "2026-12-07T06:55:43Z",
+    "title": "Breathe - Extended Mix",
+    "artists": [
+      "Télépopmusik",
+      "Angela McCluskey"
+    ],
+    "artist": "Télépopmusik, Angela McCluskey",
+    "album": "Breathe (Remixes)",
+    "duration_ms": 436306,
+    "isrc": "FR06S0100642",
+    "uri": "spotify:track:1M78umlHo6p8w6dl1WZJRt",
+    "spotify_url": "https://open.spotify.com/track/1M78umlHo6p8w6dl1WZJRt"
+  },
+  {
+    "added_at": "2026-12-07T06:17:43Z",
+    "title": "I Remember",
+    "artists": [
+      "deadmau5",
+      "Kaskade"
+    ],
+    "artist": "deadmau5, Kaskade",
+    "album": "For Lack Of A Better Album Title",
+    "duration_ms": 595600,
+    "isrc": "GBTDG0800027",
+    "uri": "spotify:track:1bx4iBvaMkv4AeObSnIWAE",
+    "spotify_url": "https://open.spotify.com/track/1bx4iBvaMkv4AeObSnIWAE"
+  },
+  {
     "added_at": "2026-12-04T06:57:08Z",
     "title": "Famous Men",
     "artists": [
@@ -28084,19 +28197,6 @@
     "isrc": "USWB12201788",
     "uri": "spotify:track:1UcyzhmBDfdw07DiuT7DEG",
     "spotify_url": "https://open.spotify.com/track/1UcyzhmBDfdw07DiuT7DEG"
-  },
-  {
-    "added_at": "2026-04-26T05:25:00Z",
-    "title": "Perfect Time",
-    "artists": [
-      "Sawano Hiroyuki"
-    ],
-    "artist": "Sawano Hiroyuki",
-    "album": "劇場版 七つの大罪 天空の囚われ人　オリジナル・サウンドトラック",
-    "duration_ms": 283640,
-    "isrc": "JPE301401275",
-    "uri": "spotify:track:6jUFAKIg1z74i322Cvdo4c",
-    "spotify_url": "https://open.spotify.com/track/6jUFAKIg1z74i322Cvdo4c"
   },
   {
     "added_at": "2026-04-26T05:23:20Z",
