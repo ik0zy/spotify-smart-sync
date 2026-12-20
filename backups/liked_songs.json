@@ -1,5 +1,96 @@
 [
   {
+    "added_at": "2026-12-19T07:48:35Z",
+    "title": "E85",
+    "artists": [
+      "Don Toliver"
+    ],
+    "artist": "Don Toliver",
+    "album": "OCTANE",
+    "duration_ms": 153181,
+    "isrc": "USAT22600117",
+    "uri": "spotify:track:3B4cjvGlPvyBLNG3AzEgkZ",
+    "spotify_url": "https://open.spotify.com/track/3B4cjvGlPvyBLNG3AzEgkZ"
+  },
+  {
+    "added_at": "2026-12-17T14:30:56Z",
+    "title": "You Don't Know Me",
+    "artists": [
+      "Apparat"
+    ],
+    "artist": "Apparat",
+    "album": "Walls",
+    "duration_ms": 264533,
+    "isrc": "DEX180700034",
+    "uri": "spotify:track:58l5UlRhaYoOFpKsxfcSOF",
+    "spotify_url": "https://open.spotify.com/track/58l5UlRhaYoOFpKsxfcSOF"
+  },
+  {
+    "added_at": "2026-12-16T14:35:17Z",
+    "title": "Feel It Still",
+    "artists": [
+      "Portugal. The Man"
+    ],
+    "artist": "Portugal. The Man",
+    "album": "Woodstock",
+    "duration_ms": 163253,
+    "isrc": "USAT21700437",
+    "uri": "spotify:track:6QgjcU0zLnzq5OrUoSZ3OK",
+    "spotify_url": "https://open.spotify.com/track/6QgjcU0zLnzq5OrUoSZ3OK"
+  },
+  {
+    "added_at": "2026-12-16T05:05:05Z",
+    "title": "Silver Springs - Live at Warner Brothers Studios in Burbank, CA 5/23/97",
+    "artists": [
+      "Fleetwood Mac"
+    ],
+    "artist": "Fleetwood Mac",
+    "album": "The Dance",
+    "duration_ms": 341733,
+    "isrc": "USRE19700403",
+    "uri": "spotify:track:1QEzs30PUAJJPbHL1e4NYH",
+    "spotify_url": "https://open.spotify.com/track/1QEzs30PUAJJPbHL1e4NYH"
+  },
+  {
+    "added_at": "2026-12-16T04:56:41Z",
+    "title": "On Sight",
+    "artists": [
+      "Kanye West"
+    ],
+    "artist": "Kanye West",
+    "album": "Yeezus",
+    "duration_ms": 156480,
+    "isrc": "USUM71307527",
+    "uri": "spotify:track:1gqkRc9WtOpnGIqxf2Hvzr",
+    "spotify_url": "https://open.spotify.com/track/1gqkRc9WtOpnGIqxf2Hvzr"
+  },
+  {
+    "added_at": "2026-12-15T18:13:45Z",
+    "title": "93 'Til Infinity",
+    "artists": [
+      "Souls Of Mischief"
+    ],
+    "artist": "Souls Of Mischief",
+    "album": "93 'til Infinity",
+    "duration_ms": 286440,
+    "isrc": "USJI10400408",
+    "uri": "spotify:track:0PV1TFUMTBrDETzW6KQulB",
+    "spotify_url": "https://open.spotify.com/track/0PV1TFUMTBrDETzW6KQulB"
+  },
+  {
+    "added_at": "2026-12-15T17:45:30Z",
+    "title": "Rebel Yell - Remastered 1999",
+    "artists": [
+      "Billy Idol"
+    ],
+    "artist": "Billy Idol",
+    "album": "Greatest Hits",
+    "duration_ms": 286840,
+    "isrc": "USCH39900054",
+    "uri": "spotify:track:2ZTIw0fZhFp3nnvF41nvVc",
+    "spotify_url": "https://open.spotify.com/track/2ZTIw0fZhFp3nnvF41nvVc"
+  },
+  {
     "added_at": "2026-12-11T06:55:08Z",
     "title": "My Only Vice (feat. The Weeknd)",
     "artists": [
@@ -11781,19 +11872,6 @@
     "isrc": "TCAAW1157088",
     "uri": "spotify:track:6jKBCAD6bistV2SrVUmKfW",
     "spotify_url": "https://open.spotify.com/track/6jKBCAD6bistV2SrVUmKfW"
-  },
-  {
-    "added_at": "2026-04-28T00:31:40Z",
-    "title": "Cat Chase",
-    "artists": [
-      "RADWIMPS"
-    ],
-    "artist": "RADWIMPS",
-    "album": "Suzume (Motion Picture Soundtrack)",
-    "duration_ms": 135733,
-    "isrc": "JPV972200079",
-    "uri": "spotify:track:7gXXJ5dDfswRXGg19q3N6h",
-    "spotify_url": "https://open.spotify.com/track/7gXXJ5dDfswRXGg19q3N6h"
   },
   {
     "added_at": "2026-04-28T00:26:40Z",
@@ -23873,19 +23951,6 @@
     "spotify_url": "https://open.spotify.com/track/25h4K4GhdYFE8zr2mgtYmB"
   },
   {
-    "added_at": "2026-04-26T16:36:40Z",
-    "title": "Love Will Tear Us Apart",
-    "artists": [
-      "Joy Division"
-    ],
-    "artist": "Joy Division",
-    "album": "80's Hits",
-    "duration_ms": 204621,
-    "isrc": "GBCRL1000175",
-    "uri": "spotify:track:7fuK95pqqaz7NHQqRo1cvg",
-    "spotify_url": "https://open.spotify.com/track/7fuK95pqqaz7NHQqRo1cvg"
-  },
-  {
     "added_at": "2026-04-26T16:33:20Z",
     "title": "Love Will Tear Us Apart",
     "artists": [
@@ -27779,19 +27844,6 @@
     "isrc": "USAT22401062",
     "uri": "spotify:track:1LAlLBTGBUO0MDA8IbSysd",
     "spotify_url": "https://open.spotify.com/track/1LAlLBTGBUO0MDA8IbSysd"
-  },
-  {
-    "added_at": "2026-04-26T06:33:20Z",
-    "title": "Overcompensate - Edit",
-    "artists": [
-      "Twenty One Pilots"
-    ],
-    "artist": "Twenty One Pilots",
-    "album": "20s Top Tracks",
-    "duration_ms": 190733,
-    "isrc": "USAT22401064",
-    "uri": "spotify:track:3GM2Y96mEf1efA8wdptDcN",
-    "spotify_url": "https://open.spotify.com/track/3GM2Y96mEf1efA8wdptDcN"
   },
   {
     "added_at": "2026-04-26T06:30:00Z",
